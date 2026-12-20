@@ -1,0 +1,6 @@
+{
+  "name": "World Atlas",
+  "description": "Interactive bilingual (English and Bengali) world geography and knowledge explorer with accurate cartographic coordinate tools, dual-theme GIS workspace, and offline-ready local architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

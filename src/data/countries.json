@@ -1,0 +1,8822 @@
+[
+  {
+    "cca2": "AF",
+    "cca3": "AFG",
+    "ccn3": "004",
+    "nameEn": "Afghanistan",
+    "officialNameEn": "Islamic Republic of Afghanistan",
+    "nameBn": "আফগানিস্তান",
+    "flag": "🇦🇫",
+    "capitalEn": "Kabul",
+    "capitalBn": "কাবুল",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "areaKm2": 652230,
+    "latlng": [
+      33,
+      65
+    ],
+    "borders": [
+      "IRN",
+      "PAK",
+      "TKM",
+      "UZB",
+      "TJK",
+      "CHN"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Dari",
+      "Pashto",
+      "Turkmen"
+    ],
+    "currencies": [
+      {
+        "code": "AFN",
+        "name": "Afghan afghani",
+        "symbol": "؋"
+      }
+    ],
+    "callingCode": "+93",
+    "tld": [
+      ".af"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "AL",
+    "cca3": "ALB",
+    "ccn3": "008",
+    "nameEn": "Albania",
+    "officialNameEn": "Republic of Albania",
+    "nameBn": "আলবেনিয়া",
+    "flag": "🇦🇱",
+    "capitalEn": "Tirana",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "areaKm2": 28748,
+    "latlng": [
+      41,
+      20
+    ],
+    "borders": [
+      "MNE",
+      "GRC",
+      "MKD",
+      "UNK"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Albanian"
+    ],
+    "currencies": [
+      {
+        "code": "ALL",
+        "name": "Albanian lek",
+        "symbol": "L"
+      }
+    ],
+    "callingCode": "+355",
+    "tld": [
+      ".al"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "DZ",
+    "cca3": "DZA",
+    "ccn3": "012",
+    "nameEn": "Algeria",
+    "officialNameEn": "People's Democratic Republic of Algeria",
+    "nameBn": "আলজেরিয়া",
+    "flag": "🇩🇿",
+    "capitalEn": "Algiers",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "areaKm2": 2381741,
+    "latlng": [
+      28,
+      3
+    ],
+    "borders": [
+      "TUN",
+      "LBY",
+      "NER",
+      "ESH",
+      "MRT",
+      "MLI",
+      "MAR"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "DZD",
+        "name": "Algerian dinar",
+        "symbol": "د.ج"
+      }
+    ],
+    "callingCode": "+213",
+    "tld": [
+      ".dz",
+      "الجزائر."
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "AD",
+    "cca3": "AND",
+    "ccn3": "020",
+    "nameEn": "Andorra",
+    "officialNameEn": "Principality of Andorra",
+    "nameBn": "অ্যান্ডোরা",
+    "flag": "🇦🇩",
+    "capitalEn": "Andorra la Vella",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "areaKm2": 468,
+    "latlng": [
+      42.5,
+      1.5
+    ],
+    "borders": [
+      "FRA",
+      "ESP"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Catalan"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+376",
+    "tld": [
+      ".ad"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "AO",
+    "cca3": "AGO",
+    "ccn3": "024",
+    "nameEn": "Angola",
+    "officialNameEn": "Republic of Angola",
+    "nameBn": "অ্যাঙ্গোলা",
+    "flag": "🇦🇴",
+    "capitalEn": "Luanda",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "areaKm2": 1246700,
+    "latlng": [
+      -12.5,
+      18.5
+    ],
+    "borders": [
+      "COG",
+      "COD",
+      "ZMB",
+      "NAM"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Portuguese"
+    ],
+    "currencies": [
+      {
+        "code": "AOA",
+        "name": "Angolan kwanza",
+        "symbol": "Kz"
+      }
+    ],
+    "callingCode": "+244",
+    "tld": [
+      ".ao"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "AQ",
+    "cca3": "ATA",
+    "ccn3": "010",
+    "nameEn": "Antarctica",
+    "officialNameEn": "Antarctica",
+    "nameBn": "অ্যান্টার্কটিকা",
+    "flag": "🇦🇶",
+    "capitalEn": null,
+    "capitalBn": null,
+    "continent": "Antarctica",
+    "region": "Antarctic",
+    "subregion": "Antarctic",
+    "areaKm2": 14000000,
+    "latlng": [
+      -90,
+      0
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [],
+    "currencies": [],
+    "callingCode": null,
+    "tld": [
+      ".aq"
+    ],
+    "unMember": false,
+    "recognitionStatus": "antarctica",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "AG",
+    "cca3": "ATG",
+    "ccn3": "028",
+    "nameEn": "Antigua and Barbuda",
+    "officialNameEn": "Antigua and Barbuda",
+    "nameBn": null,
+    "flag": "🇦🇬",
+    "capitalEn": "Saint John's",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "areaKm2": 442,
+    "latlng": [
+      17.05,
+      -61.8
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "XCD",
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+1268",
+    "tld": [
+      ".ag"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "AR",
+    "cca3": "ARG",
+    "ccn3": "032",
+    "nameEn": "Argentina",
+    "officialNameEn": "Argentine Republic",
+    "nameBn": "আর্জেন্টিনা",
+    "flag": "🇦🇷",
+    "capitalEn": "Buenos Aires",
+    "capitalBn": "বুয়েনস আইরেস",
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America",
+    "areaKm2": 2780400,
+    "latlng": [
+      -34,
+      -64
+    ],
+    "borders": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "PRY",
+      "URY"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Guaraní",
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "ARS",
+        "name": "Argentine peso",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+54",
+    "tld": [
+      ".ar"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "AM",
+    "cca3": "ARM",
+    "ccn3": "051",
+    "nameEn": "Armenia",
+    "officialNameEn": "Republic of Armenia",
+    "nameBn": "আর্মেনিয়া",
+    "flag": "🇦🇲",
+    "capitalEn": "Yerevan",
+    "capitalBn": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "areaKm2": 29743,
+    "latlng": [
+      40,
+      45
+    ],
+    "borders": [
+      "AZE",
+      "GEO",
+      "IRN",
+      "TUR"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Armenian"
+    ],
+    "currencies": [
+      {
+        "code": "AMD",
+        "name": "Armenian dram",
+        "symbol": "֏"
+      }
+    ],
+    "callingCode": "+374",
+    "tld": [
+      ".am"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "AU",
+    "cca3": "AUS",
+    "ccn3": "036",
+    "nameEn": "Australia",
+    "officialNameEn": "Commonwealth of Australia",
+    "nameBn": "অস্ট্রেলিয়া",
+    "flag": "🇦🇺",
+    "capitalEn": "Canberra",
+    "capitalBn": "ক্যানবেরা",
+    "continent": "Australia/Oceania",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "areaKm2": 7692024,
+    "latlng": [
+      -27,
+      133
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "AUD",
+        "name": "Australian dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+61",
+    "tld": [
+      ".au"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "AT",
+    "cca3": "AUT",
+    "ccn3": "040",
+    "nameEn": "Austria",
+    "officialNameEn": "Republic of Austria",
+    "nameBn": "অস্ট্রিয়া",
+    "flag": "🇦🇹",
+    "capitalEn": "Vienna",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "areaKm2": 83871,
+    "latlng": [
+      47.33333333,
+      13.33333333
+    ],
+    "borders": [
+      "CZE",
+      "DEU",
+      "HUN",
+      "ITA",
+      "LIE",
+      "SVK",
+      "SVN",
+      "CHE"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Austro-Bavarian German"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+43",
+    "tld": [
+      ".at"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "AZ",
+    "cca3": "AZE",
+    "ccn3": "031",
+    "nameEn": "Azerbaijan",
+    "officialNameEn": "Republic of Azerbaijan",
+    "nameBn": "আজারবাইজান",
+    "flag": "🇦🇿",
+    "capitalEn": "Baku",
+    "capitalBn": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "areaKm2": 86600,
+    "latlng": [
+      40.5,
+      47.5
+    ],
+    "borders": [
+      "ARM",
+      "GEO",
+      "IRN",
+      "RUS",
+      "TUR"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Azerbaijani",
+      "Russian"
+    ],
+    "currencies": [
+      {
+        "code": "AZN",
+        "name": "Azerbaijani manat",
+        "symbol": "₼"
+      }
+    ],
+    "callingCode": "+994",
+    "tld": [
+      ".az"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "BS",
+    "cca3": "BHS",
+    "ccn3": "044",
+    "nameEn": "Bahamas",
+    "officialNameEn": "Commonwealth of the Bahamas",
+    "nameBn": "বাহামা",
+    "flag": "🇧🇸",
+    "capitalEn": "Nassau",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "areaKm2": 13943,
+    "latlng": [
+      24.25,
+      -76
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "BSD",
+        "name": "Bahamian dollar",
+        "symbol": "$"
+      },
+      {
+        "code": "USD",
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+1242",
+    "tld": [
+      ".bs"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "BH",
+    "cca3": "BHR",
+    "ccn3": "048",
+    "nameEn": "Bahrain",
+    "officialNameEn": "Kingdom of Bahrain",
+    "nameBn": "বাহরাইন",
+    "flag": "🇧🇭",
+    "capitalEn": "Manama",
+    "capitalBn": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "areaKm2": 765,
+    "latlng": [
+      26,
+      50.55
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "BHD",
+        "name": "Bahraini dinar",
+        "symbol": ".د.ب"
+      }
+    ],
+    "callingCode": "+973",
+    "tld": [
+      ".bh"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "BD",
+    "cca3": "BGD",
+    "ccn3": "050",
+    "nameEn": "Bangladesh",
+    "officialNameEn": "People's Republic of Bangladesh",
+    "nameBn": "বাংলাদেশ",
+    "flag": "🇧🇩",
+    "capitalEn": "Dhaka",
+    "capitalBn": "ঢাকা",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "areaKm2": 147570,
+    "latlng": [
+      24,
+      90
+    ],
+    "borders": [
+      "MMR",
+      "IND"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Bengali"
+    ],
+    "currencies": [
+      {
+        "code": "BDT",
+        "name": "Bangladeshi taka",
+        "symbol": "৳"
+      }
+    ],
+    "callingCode": "+880",
+    "tld": [
+      ".bd"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "BB",
+    "cca3": "BRB",
+    "ccn3": "052",
+    "nameEn": "Barbados",
+    "officialNameEn": "Barbados",
+    "nameBn": "বার্বাডোস",
+    "flag": "🇧🇧",
+    "capitalEn": "Bridgetown",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "areaKm2": 430,
+    "latlng": [
+      13.16666666,
+      -59.53333333
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "BBD",
+        "name": "Barbadian dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+1246",
+    "tld": [
+      ".bb"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "BY",
+    "cca3": "BLR",
+    "ccn3": "112",
+    "nameEn": "Belarus",
+    "officialNameEn": "Republic of Belarus",
+    "nameBn": "বেলারুশ",
+    "flag": "🇧🇾",
+    "capitalEn": "Minsk",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "areaKm2": 207600,
+    "latlng": [
+      53,
+      28
+    ],
+    "borders": [
+      "LVA",
+      "LTU",
+      "POL",
+      "RUS",
+      "UKR"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Belarusian",
+      "Russian"
+    ],
+    "currencies": [
+      {
+        "code": "BYN",
+        "name": "Belarusian ruble",
+        "symbol": "Br"
+      }
+    ],
+    "callingCode": "+375",
+    "tld": [
+      ".by"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "BE",
+    "cca3": "BEL",
+    "ccn3": "056",
+    "nameEn": "Belgium",
+    "officialNameEn": "Kingdom of Belgium",
+    "nameBn": "বেলজিয়াম",
+    "flag": "🇧🇪",
+    "capitalEn": "Brussels",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "areaKm2": 30528,
+    "latlng": [
+      50.83333333,
+      4
+    ],
+    "borders": [
+      "FRA",
+      "DEU",
+      "LUX",
+      "NLD"
+    ],
+    "landlocked": false,
+    "languages": [
+      "German",
+      "French",
+      "Dutch"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+32",
+    "tld": [
+      ".be"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "BZ",
+    "cca3": "BLZ",
+    "ccn3": "084",
+    "nameEn": "Belize",
+    "officialNameEn": "Belize",
+    "nameBn": "বেলিজ",
+    "flag": "🇧🇿",
+    "capitalEn": "Belmopan",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Central America",
+    "areaKm2": 22966,
+    "latlng": [
+      17.25,
+      -88.75
+    ],
+    "borders": [
+      "GTM",
+      "MEX"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Belizean Creole",
+      "English",
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "BZD",
+        "name": "Belize dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+501",
+    "tld": [
+      ".bz"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "BJ",
+    "cca3": "BEN",
+    "ccn3": "204",
+    "nameEn": "Benin",
+    "officialNameEn": "Republic of Benin",
+    "nameBn": "বেনিন",
+    "flag": "🇧🇯",
+    "capitalEn": "Porto-Novo",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "areaKm2": 112622,
+    "latlng": [
+      9.5,
+      2.25
+    ],
+    "borders": [
+      "BFA",
+      "NER",
+      "NGA",
+      "TGO"
+    ],
+    "landlocked": false,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "callingCode": "+229",
+    "tld": [
+      ".bj"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "BT",
+    "cca3": "BTN",
+    "ccn3": "064",
+    "nameEn": "Bhutan",
+    "officialNameEn": "Kingdom of Bhutan",
+    "nameBn": "ভুটান",
+    "flag": "🇧🇹",
+    "capitalEn": "Thimphu",
+    "capitalBn": "থিম্পু",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "areaKm2": 38394,
+    "latlng": [
+      27.5,
+      90.5
+    ],
+    "borders": [
+      "CHN",
+      "IND"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Dzongkha"
+    ],
+    "currencies": [
+      {
+        "code": "BTN",
+        "name": "Bhutanese ngultrum",
+        "symbol": "Nu."
+      },
+      {
+        "code": "INR",
+        "name": "Indian rupee",
+        "symbol": "₹"
+      }
+    ],
+    "callingCode": "+975",
+    "tld": [
+      ".bt"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "BO",
+    "cca3": "BOL",
+    "ccn3": "068",
+    "nameEn": "Bolivia",
+    "officialNameEn": "Plurinational State of Bolivia",
+    "nameBn": "বলিভিয়া",
+    "flag": "🇧🇴",
+    "capitalEn": "Sucre",
+    "capitalBn": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America",
+    "areaKm2": 1098581,
+    "latlng": [
+      -17,
+      -65
+    ],
+    "borders": [
+      "ARG",
+      "BRA",
+      "CHL",
+      "PRY",
+      "PER"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Aymara",
+      "Guaraní",
+      "Quechua",
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "BOB",
+        "name": "Bolivian boliviano",
+        "symbol": "Bs."
+      }
+    ],
+    "callingCode": "+591",
+    "tld": [
+      ".bo"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "BA",
+    "cca3": "BIH",
+    "ccn3": "070",
+    "nameEn": "Bosnia and Herzegovina",
+    "officialNameEn": "Bosnia and Herzegovina",
+    "nameBn": "বসনিয়া ও হার্জেগোভিনা",
+    "flag": "🇧🇦",
+    "capitalEn": "Sarajevo",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "areaKm2": 51209,
+    "latlng": [
+      44,
+      18
+    ],
+    "borders": [
+      "HRV",
+      "MNE",
+      "SRB"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Bosnian",
+      "Croatian",
+      "Serbian"
+    ],
+    "currencies": [
+      {
+        "code": "BAM",
+        "name": "Bosnia and Herzegovina convertible mark",
+        "symbol": "KM"
+      }
+    ],
+    "callingCode": "+387",
+    "tld": [
+      ".ba"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "BW",
+    "cca3": "BWA",
+    "ccn3": "072",
+    "nameEn": "Botswana",
+    "officialNameEn": "Republic of Botswana",
+    "nameBn": "বতসোয়ানা",
+    "flag": "🇧🇼",
+    "capitalEn": "Gaborone",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "areaKm2": 582000,
+    "latlng": [
+      -22,
+      24
+    ],
+    "borders": [
+      "NAM",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+    ],
+    "landlocked": true,
+    "languages": [
+      "English",
+      "Tswana"
+    ],
+    "currencies": [
+      {
+        "code": "BWP",
+        "name": "Botswana pula",
+        "symbol": "P"
+      }
+    ],
+    "callingCode": "+267",
+    "tld": [
+      ".bw"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "BR",
+    "cca3": "BRA",
+    "ccn3": "076",
+    "nameEn": "Brazil",
+    "officialNameEn": "Federative Republic of Brazil",
+    "nameBn": "ব্রাজিল",
+    "flag": "🇧🇷",
+    "capitalEn": "Brasília",
+    "capitalBn": "ব্রাসিলিয়া",
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America",
+    "areaKm2": 8515767,
+    "latlng": [
+      -10,
+      -55
+    ],
+    "borders": [
+      "ARG",
+      "BOL",
+      "COL",
+      "GUF",
+      "GUY",
+      "PRY",
+      "PER",
+      "SUR",
+      "URY",
+      "VEN"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Portuguese"
+    ],
+    "currencies": [
+      {
+        "code": "BRL",
+        "name": "Brazilian real",
+        "symbol": "R$"
+      }
+    ],
+    "callingCode": "+55",
+    "tld": [
+      ".br"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "BN",
+    "cca3": "BRN",
+    "ccn3": "096",
+    "nameEn": "Brunei",
+    "officialNameEn": "Nation of Brunei, Abode of Peace",
+    "nameBn": "ব্রুনাই",
+    "flag": "🇧🇳",
+    "capitalEn": "Bandar Seri Begawan",
+    "capitalBn": "বন্দর সেরি বেগাওয়ান",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "areaKm2": 5765,
+    "latlng": [
+      4.5,
+      114.66666666
+    ],
+    "borders": [
+      "MYS"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Malay"
+    ],
+    "currencies": [
+      {
+        "code": "BND",
+        "name": "Brunei dollar",
+        "symbol": "$"
+      },
+      {
+        "code": "SGD",
+        "name": "Singapore dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+673",
+    "tld": [
+      ".bn"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "BG",
+    "cca3": "BGR",
+    "ccn3": "100",
+    "nameEn": "Bulgaria",
+    "officialNameEn": "Republic of Bulgaria",
+    "nameBn": "বুলগেরিয়া",
+    "flag": "🇧🇬",
+    "capitalEn": "Sofia",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "areaKm2": 110879,
+    "latlng": [
+      43,
+      25
+    ],
+    "borders": [
+      "GRC",
+      "MKD",
+      "ROU",
+      "SRB",
+      "TUR"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Bulgarian"
+    ],
+    "currencies": [
+      {
+        "code": "BGN",
+        "name": "Bulgarian lev",
+        "symbol": "лв"
+      }
+    ],
+    "callingCode": "+359",
+    "tld": [
+      ".bg"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "BF",
+    "cca3": "BFA",
+    "ccn3": "854",
+    "nameEn": "Burkina Faso",
+    "officialNameEn": "Burkina Faso",
+    "nameBn": "বুর্কিনা ফাসো",
+    "flag": "🇧🇫",
+    "capitalEn": "Ouagadougou",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "areaKm2": 272967,
+    "latlng": [
+      13,
+      -2
+    ],
+    "borders": [
+      "BEN",
+      "CIV",
+      "GHA",
+      "MLI",
+      "NER",
+      "TGO"
+    ],
+    "landlocked": true,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "callingCode": "+226",
+    "tld": [
+      ".bf"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "BI",
+    "cca3": "BDI",
+    "ccn3": "108",
+    "nameEn": "Burundi",
+    "officialNameEn": "Republic of Burundi",
+    "nameBn": "বুরুন্ডি",
+    "flag": "🇧🇮",
+    "capitalEn": "Gitega",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "areaKm2": 27834,
+    "latlng": [
+      -3.5,
+      30
+    ],
+    "borders": [
+      "COD",
+      "RWA",
+      "TZA"
+    ],
+    "landlocked": true,
+    "languages": [
+      "French",
+      "Kirundi"
+    ],
+    "currencies": [
+      {
+        "code": "BIF",
+        "name": "Burundian franc",
+        "symbol": "Fr"
+      }
+    ],
+    "callingCode": "+257",
+    "tld": [
+      ".bi"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "KH",
+    "cca3": "KHM",
+    "ccn3": "116",
+    "nameEn": "Cambodia",
+    "officialNameEn": "Kingdom of Cambodia",
+    "nameBn": "কম্বোডিয়া",
+    "flag": "🇰🇭",
+    "capitalEn": "Phnom Penh",
+    "capitalBn": "নমপেন",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "areaKm2": 181035,
+    "latlng": [
+      13,
+      105
+    ],
+    "borders": [
+      "LAO",
+      "THA",
+      "VNM"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Khmer"
+    ],
+    "currencies": [
+      {
+        "code": "KHR",
+        "name": "Cambodian riel",
+        "symbol": "៛"
+      },
+      {
+        "code": "USD",
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+855",
+    "tld": [
+      ".kh"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "CM",
+    "cca3": "CMR",
+    "ccn3": "120",
+    "nameEn": "Cameroon",
+    "officialNameEn": "Republic of Cameroon",
+    "nameBn": "ক্যামেরুন",
+    "flag": "🇨🇲",
+    "capitalEn": "Yaoundé",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "areaKm2": 475442,
+    "latlng": [
+      6,
+      12
+    ],
+    "borders": [
+      "CAF",
+      "TCD",
+      "COG",
+      "GNQ",
+      "GAB",
+      "NGA"
+    ],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XAF",
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "callingCode": "+237",
+    "tld": [
+      ".cm"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "CA",
+    "cca3": "CAN",
+    "ccn3": "124",
+    "nameEn": "Canada",
+    "officialNameEn": "Canada",
+    "nameBn": "কানাডা",
+    "flag": "🇨🇦",
+    "capitalEn": "Ottawa",
+    "capitalBn": "অটোয়া",
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "North America",
+    "areaKm2": 9984670,
+    "latlng": [
+      60,
+      -95
+    ],
+    "borders": [
+      "USA"
+    ],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "CAD",
+        "name": "Canadian dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+1",
+    "tld": [
+      ".ca"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "CV",
+    "cca3": "CPV",
+    "ccn3": "132",
+    "nameEn": "Cape Verde",
+    "officialNameEn": "Republic of Cabo Verde",
+    "nameBn": null,
+    "flag": "🇨🇻",
+    "capitalEn": "Praia",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "areaKm2": 4033,
+    "latlng": [
+      16,
+      -24
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "Portuguese"
+    ],
+    "currencies": [
+      {
+        "code": "CVE",
+        "name": "Cape Verdean escudo",
+        "symbol": "Esc"
+      }
+    ],
+    "callingCode": "+238",
+    "tld": [
+      ".cv"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "CF",
+    "cca3": "CAF",
+    "ccn3": "140",
+    "nameEn": "Central African Republic",
+    "officialNameEn": "Central African Republic",
+    "nameBn": "মধ্য আফ্রিকান প্রজাতন্ত্র",
+    "flag": "🇨🇫",
+    "capitalEn": "Bangui",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "areaKm2": 622984,
+    "latlng": [
+      7,
+      21
+    ],
+    "borders": [
+      "CMR",
+      "TCD",
+      "COD",
+      "COG",
+      "SSD",
+      "SDN"
+    ],
+    "landlocked": true,
+    "languages": [
+      "French",
+      "Sango"
+    ],
+    "currencies": [
+      {
+        "code": "XAF",
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "callingCode": "+236",
+    "tld": [
+      ".cf"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "TD",
+    "cca3": "TCD",
+    "ccn3": "148",
+    "nameEn": "Chad",
+    "officialNameEn": "Republic of Chad",
+    "nameBn": "চাদ",
+    "flag": "🇹🇩",
+    "capitalEn": "N'Djamena",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "areaKm2": 1284000,
+    "latlng": [
+      15,
+      19
+    ],
+    "borders": [
+      "CMR",
+      "CAF",
+      "LBY",
+      "NER",
+      "NGA",
+      "SDN"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XAF",
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "callingCode": "+235",
+    "tld": [
+      ".td"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "CL",
+    "cca3": "CHL",
+    "ccn3": "152",
+    "nameEn": "Chile",
+    "officialNameEn": "Republic of Chile",
+    "nameBn": "চিলি",
+    "flag": "🇨🇱",
+    "capitalEn": "Santiago",
+    "capitalBn": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America",
+    "areaKm2": 756102,
+    "latlng": [
+      -30,
+      -71
+    ],
+    "borders": [
+      "ARG",
+      "BOL",
+      "PER"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "CLP",
+        "name": "Chilean peso",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+56",
+    "tld": [
+      ".cl"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "CN",
+    "cca3": "CHN",
+    "ccn3": "156",
+    "nameEn": "China",
+    "officialNameEn": "People's Republic of China",
+    "nameBn": "চীন",
+    "flag": "🇨🇳",
+    "capitalEn": "Beijing",
+    "capitalBn": "বেইজিং",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "areaKm2": 9706961,
+    "latlng": [
+      35,
+      105
+    ],
+    "borders": [
+      "AFG",
+      "BTN",
+      "MMR",
+      "HKG",
+      "IND",
+      "KAZ",
+      "NPL",
+      "PRK",
+      "KGZ",
+      "LAO",
+      "MAC",
+      "MNG",
+      "PAK",
+      "RUS",
+      "TJK",
+      "VNM"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Chinese"
+    ],
+    "currencies": [
+      {
+        "code": "CNY",
+        "name": "Chinese yuan",
+        "symbol": "¥"
+      }
+    ],
+    "callingCode": "+86",
+    "tld": [
+      ".cn",
+      ".中国",
+      ".中國",
+      ".公司",
+      ".网络"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "CO",
+    "cca3": "COL",
+    "ccn3": "170",
+    "nameEn": "Colombia",
+    "officialNameEn": "Republic of Colombia",
+    "nameBn": "কলম্বিয়া",
+    "flag": "🇨🇴",
+    "capitalEn": "Bogotá",
+    "capitalBn": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America",
+    "areaKm2": 1141748,
+    "latlng": [
+      4,
+      -72
+    ],
+    "borders": [
+      "BRA",
+      "ECU",
+      "PAN",
+      "PER",
+      "VEN"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "COP",
+        "name": "Colombian peso",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+57",
+    "tld": [
+      ".co"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "KM",
+    "cca3": "COM",
+    "ccn3": "174",
+    "nameEn": "Comoros",
+    "officialNameEn": "Union of the Comoros",
+    "nameBn": null,
+    "flag": "🇰🇲",
+    "capitalEn": "Moroni",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "areaKm2": 1862,
+    "latlng": [
+      -12.16666666,
+      44.25
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "Arabic",
+      "French",
+      "Comorian"
+    ],
+    "currencies": [
+      {
+        "code": "KMF",
+        "name": "Comorian franc",
+        "symbol": "Fr"
+      }
+    ],
+    "callingCode": "+269",
+    "tld": [
+      ".km"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "CR",
+    "cca3": "CRI",
+    "ccn3": "188",
+    "nameEn": "Costa Rica",
+    "officialNameEn": "Republic of Costa Rica",
+    "nameBn": "কোস্টারিকা",
+    "flag": "🇨🇷",
+    "capitalEn": "San José",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Central America",
+    "areaKm2": 51100,
+    "latlng": [
+      10,
+      -84
+    ],
+    "borders": [
+      "NIC",
+      "PAN"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "CRC",
+        "name": "Costa Rican colón",
+        "symbol": "₡"
+      }
+    ],
+    "callingCode": "+506",
+    "tld": [
+      ".cr"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "HR",
+    "cca3": "HRV",
+    "ccn3": "191",
+    "nameEn": "Croatia",
+    "officialNameEn": "Republic of Croatia",
+    "nameBn": "ক্রোয়েশিয়া",
+    "flag": "🇭🇷",
+    "capitalEn": "Zagreb",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "areaKm2": 56594,
+    "latlng": [
+      45.16666666,
+      15.5
+    ],
+    "borders": [
+      "BIH",
+      "HUN",
+      "MNE",
+      "SRB",
+      "SVN"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Croatian"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+385",
+    "tld": [
+      ".hr"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "CU",
+    "cca3": "CUB",
+    "ccn3": "192",
+    "nameEn": "Cuba",
+    "officialNameEn": "Republic of Cuba",
+    "nameBn": "কিউবা",
+    "flag": "🇨🇺",
+    "capitalEn": "Havana",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "areaKm2": 109884,
+    "latlng": [
+      21.5,
+      -80
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "CUC",
+        "name": "Cuban convertible peso",
+        "symbol": "$"
+      },
+      {
+        "code": "CUP",
+        "name": "Cuban peso",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+53",
+    "tld": [
+      ".cu"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "CY",
+    "cca3": "CYP",
+    "ccn3": "196",
+    "nameEn": "Cyprus",
+    "officialNameEn": "Republic of Cyprus",
+    "nameBn": "সাইপ্রাস",
+    "flag": "🇨🇾",
+    "capitalEn": "Nicosia",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "areaKm2": 9251,
+    "latlng": [
+      35,
+      33
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "Greek",
+      "Turkish"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+357",
+    "tld": [
+      ".cy"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "CZ",
+    "cca3": "CZE",
+    "ccn3": "203",
+    "nameEn": "Czechia",
+    "officialNameEn": "Czech Republic",
+    "nameBn": "চেক প্রজাতন্ত্র",
+    "flag": "🇨🇿",
+    "capitalEn": "Prague",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "areaKm2": 78865,
+    "latlng": [
+      49.75,
+      15.5
+    ],
+    "borders": [
+      "AUT",
+      "DEU",
+      "POL",
+      "SVK"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Czech",
+      "Slovak"
+    ],
+    "currencies": [
+      {
+        "code": "CZK",
+        "name": "Czech koruna",
+        "symbol": "Kč"
+      }
+    ],
+    "callingCode": "+420",
+    "tld": [
+      ".cz"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "DK",
+    "cca3": "DNK",
+    "ccn3": "208",
+    "nameEn": "Denmark",
+    "officialNameEn": "Kingdom of Denmark",
+    "nameBn": "ডেনমার্ক",
+    "flag": "🇩🇰",
+    "capitalEn": "Copenhagen",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "areaKm2": 43094,
+    "latlng": [
+      56,
+      10
+    ],
+    "borders": [
+      "DEU"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Danish"
+    ],
+    "currencies": [
+      {
+        "code": "DKK",
+        "name": "Danish krone",
+        "symbol": "kr"
+      }
+    ],
+    "callingCode": "+45",
+    "tld": [
+      ".dk"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "DJ",
+    "cca3": "DJI",
+    "ccn3": "262",
+    "nameEn": "Djibouti",
+    "officialNameEn": "Republic of Djibouti",
+    "nameBn": "জিবুতি",
+    "flag": "🇩🇯",
+    "capitalEn": "Djibouti",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "areaKm2": 23200,
+    "latlng": [
+      11.5,
+      43
+    ],
+    "borders": [
+      "ERI",
+      "ETH",
+      "SOM"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "DJF",
+        "name": "Djiboutian franc",
+        "symbol": "Fr"
+      }
+    ],
+    "callingCode": "+253",
+    "tld": [
+      ".dj"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "DM",
+    "cca3": "DMA",
+    "ccn3": "212",
+    "nameEn": "Dominica",
+    "officialNameEn": "Commonwealth of Dominica",
+    "nameBn": null,
+    "flag": "🇩🇲",
+    "capitalEn": "Roseau",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "areaKm2": 751,
+    "latlng": [
+      15.41666666,
+      -61.33333333
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "XCD",
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+1767",
+    "tld": [
+      ".dm"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "DO",
+    "cca3": "DOM",
+    "ccn3": "214",
+    "nameEn": "Dominican Republic",
+    "officialNameEn": "Dominican Republic",
+    "nameBn": "ডোমিনিকান প্রজাতন্ত্র",
+    "flag": "🇩🇴",
+    "capitalEn": "Santo Domingo",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "areaKm2": 48671,
+    "latlng": [
+      19,
+      -70.66666666
+    ],
+    "borders": [
+      "HTI"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "DOP",
+        "name": "Dominican peso",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+1",
+    "tld": [
+      ".do"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "CD",
+    "cca3": "COD",
+    "ccn3": "180",
+    "nameEn": "DR Congo",
+    "officialNameEn": "Democratic Republic of the Congo",
+    "nameBn": "গণতান্ত্রিক কঙ্গো প্রজাতন্ত্র",
+    "flag": "🇨🇩",
+    "capitalEn": "Kinshasa",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "areaKm2": 2344858,
+    "latlng": [
+      0,
+      25
+    ],
+    "borders": [
+      "AGO",
+      "BDI",
+      "CAF",
+      "COG",
+      "RWA",
+      "SSD",
+      "TZA",
+      "UGA",
+      "ZMB"
+    ],
+    "landlocked": false,
+    "languages": [
+      "French",
+      "Kikongo",
+      "Lingala",
+      "Tshiluba",
+      "Swahili"
+    ],
+    "currencies": [
+      {
+        "code": "CDF",
+        "name": "Congolese franc",
+        "symbol": "FC"
+      }
+    ],
+    "callingCode": "+243",
+    "tld": [
+      ".cd"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "EC",
+    "cca3": "ECU",
+    "ccn3": "218",
+    "nameEn": "Ecuador",
+    "officialNameEn": "Republic of Ecuador",
+    "nameBn": "ইকুয়েডর",
+    "flag": "🇪🇨",
+    "capitalEn": "Quito",
+    "capitalBn": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America",
+    "areaKm2": 276841,
+    "latlng": [
+      -2,
+      -77.5
+    ],
+    "borders": [
+      "COL",
+      "PER"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+593",
+    "tld": [
+      ".ec"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "EG",
+    "cca3": "EGY",
+    "ccn3": "818",
+    "nameEn": "Egypt",
+    "officialNameEn": "Arab Republic of Egypt",
+    "nameBn": "মিশর",
+    "flag": "🇪🇬",
+    "capitalEn": "Cairo",
+    "capitalBn": "কায়রো",
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "areaKm2": 1002450,
+    "latlng": [
+      27,
+      30
+    ],
+    "borders": [
+      "ISR",
+      "LBY",
+      "PSE",
+      "SDN"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "EGP",
+        "name": "Egyptian pound",
+        "symbol": "£"
+      }
+    ],
+    "callingCode": "+20",
+    "tld": [
+      ".eg",
+      ".مصر"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "SV",
+    "cca3": "SLV",
+    "ccn3": "222",
+    "nameEn": "El Salvador",
+    "officialNameEn": "Republic of El Salvador",
+    "nameBn": "এল সালভাদর",
+    "flag": "🇸🇻",
+    "capitalEn": "San Salvador",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Central America",
+    "areaKm2": 21041,
+    "latlng": [
+      13.83333333,
+      -88.91666666
+    ],
+    "borders": [
+      "GTM",
+      "HND"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+503",
+    "tld": [
+      ".sv"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "GQ",
+    "cca3": "GNQ",
+    "ccn3": "226",
+    "nameEn": "Equatorial Guinea",
+    "officialNameEn": "Republic of Equatorial Guinea",
+    "nameBn": "বিষুবীয় গিনি",
+    "flag": "🇬🇶",
+    "capitalEn": "Malabo",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "areaKm2": 28051,
+    "latlng": [
+      2,
+      10
+    ],
+    "borders": [
+      "CMR",
+      "GAB"
+    ],
+    "landlocked": false,
+    "languages": [
+      "French",
+      "Portuguese",
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "XAF",
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "callingCode": "+240",
+    "tld": [
+      ".gq"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "ER",
+    "cca3": "ERI",
+    "ccn3": "232",
+    "nameEn": "Eritrea",
+    "officialNameEn": "State of Eritrea",
+    "nameBn": "ইরিত্রিয়া",
+    "flag": "🇪🇷",
+    "capitalEn": "Asmara",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "areaKm2": 117600,
+    "latlng": [
+      15,
+      39
+    ],
+    "borders": [
+      "DJI",
+      "ETH",
+      "SDN"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Arabic",
+      "English",
+      "Tigrinya"
+    ],
+    "currencies": [
+      {
+        "code": "ERN",
+        "name": "Eritrean nakfa",
+        "symbol": "Nfk"
+      }
+    ],
+    "callingCode": "+291",
+    "tld": [
+      ".er"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "EE",
+    "cca3": "EST",
+    "ccn3": "233",
+    "nameEn": "Estonia",
+    "officialNameEn": "Republic of Estonia",
+    "nameBn": "এস্তোনিয়া",
+    "flag": "🇪🇪",
+    "capitalEn": "Tallinn",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "areaKm2": 45227,
+    "latlng": [
+      59,
+      26
+    ],
+    "borders": [
+      "LVA",
+      "RUS"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Estonian"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+372",
+    "tld": [
+      ".ee"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "SZ",
+    "cca3": "SWZ",
+    "ccn3": "748",
+    "nameEn": "Eswatini",
+    "officialNameEn": "Kingdom of Eswatini",
+    "nameBn": null,
+    "flag": "🇸🇿",
+    "capitalEn": "Lobamba",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "areaKm2": 17364,
+    "latlng": [
+      -26.5,
+      31.5
+    ],
+    "borders": [
+      "MOZ",
+      "ZAF"
+    ],
+    "landlocked": true,
+    "languages": [
+      "English",
+      "Swazi"
+    ],
+    "currencies": [
+      {
+        "code": "SZL",
+        "name": "Swazi lilangeni",
+        "symbol": "L"
+      },
+      {
+        "code": "ZAR",
+        "name": "South African rand",
+        "symbol": "R"
+      }
+    ],
+    "callingCode": "+268",
+    "tld": [
+      ".sz"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "ET",
+    "cca3": "ETH",
+    "ccn3": "231",
+    "nameEn": "Ethiopia",
+    "officialNameEn": "Federal Democratic Republic of Ethiopia",
+    "nameBn": "ইথিওপিয়া",
+    "flag": "🇪🇹",
+    "capitalEn": "Addis Ababa",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "areaKm2": 1104300,
+    "latlng": [
+      8,
+      38
+    ],
+    "borders": [
+      "DJI",
+      "ERI",
+      "KEN",
+      "SOM",
+      "SSD",
+      "SDN"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Amharic"
+    ],
+    "currencies": [
+      {
+        "code": "ETB",
+        "name": "Ethiopian birr",
+        "symbol": "Br"
+      }
+    ],
+    "callingCode": "+251",
+    "tld": [
+      ".et"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "FK",
+    "cca3": "FLK",
+    "ccn3": "238",
+    "nameEn": "Falkland Islands",
+    "officialNameEn": "Falkland Islands",
+    "nameBn": null,
+    "flag": "🇫🇰",
+    "capitalEn": "Stanley",
+    "capitalBn": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America",
+    "areaKm2": 12173,
+    "latlng": [
+      -51.75,
+      -59
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "FKP",
+        "name": "Falkland Islands pound",
+        "symbol": "£"
+      }
+    ],
+    "callingCode": "+500",
+    "tld": [
+      ".fk"
+    ],
+    "unMember": false,
+    "recognitionStatus": "territory",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "FJ",
+    "cca3": "FJI",
+    "ccn3": "242",
+    "nameEn": "Fiji",
+    "officialNameEn": "Republic of Fiji",
+    "nameBn": "ফিজি",
+    "flag": "🇫🇯",
+    "capitalEn": "Suva",
+    "capitalBn": null,
+    "continent": "Australia/Oceania",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "areaKm2": 18272,
+    "latlng": [
+      -18,
+      175
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "Fijian",
+      "Fiji Hindi"
+    ],
+    "currencies": [
+      {
+        "code": "FJD",
+        "name": "Fijian dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+679",
+    "tld": [
+      ".fj"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "FI",
+    "cca3": "FIN",
+    "ccn3": "246",
+    "nameEn": "Finland",
+    "officialNameEn": "Republic of Finland",
+    "nameBn": "ফিনল্যান্ড",
+    "flag": "🇫🇮",
+    "capitalEn": "Helsinki",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "areaKm2": 338424,
+    "latlng": [
+      64,
+      26
+    ],
+    "borders": [
+      "NOR",
+      "SWE",
+      "RUS"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Finnish",
+      "Swedish"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+358",
+    "tld": [
+      ".fi"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "FR",
+    "cca3": "FRA",
+    "ccn3": "250",
+    "nameEn": "France",
+    "officialNameEn": "French Republic",
+    "nameBn": "ফ্রান্স",
+    "flag": "🇫🇷",
+    "capitalEn": "Paris",
+    "capitalBn": "প্যারিস",
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "areaKm2": 551695,
+    "latlng": [
+      46,
+      2
+    ],
+    "borders": [
+      "AND",
+      "BEL",
+      "DEU",
+      "ITA",
+      "LUX",
+      "MCO",
+      "ESP",
+      "CHE"
+    ],
+    "landlocked": false,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+33",
+    "tld": [
+      ".fr"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "TF",
+    "cca3": "ATF",
+    "ccn3": "260",
+    "nameEn": "French Southern and Antarctic Lands",
+    "officialNameEn": "Territory of the French Southern and Antarctic Lands",
+    "nameBn": null,
+    "flag": "🇹🇫",
+    "capitalEn": "Port-aux-Français",
+    "capitalBn": null,
+    "continent": "Antarctica",
+    "region": "Antarctic",
+    "subregion": "Antarctic",
+    "areaKm2": 7747,
+    "latlng": [
+      -49.25,
+      69.167
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+262",
+    "tld": [
+      ".tf"
+    ],
+    "unMember": false,
+    "recognitionStatus": "territory",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "GA",
+    "cca3": "GAB",
+    "ccn3": "266",
+    "nameEn": "Gabon",
+    "officialNameEn": "Gabonese Republic",
+    "nameBn": "গ্যাবন",
+    "flag": "🇬🇦",
+    "capitalEn": "Libreville",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "areaKm2": 267668,
+    "latlng": [
+      -1,
+      11.75
+    ],
+    "borders": [
+      "CMR",
+      "COG",
+      "GNQ"
+    ],
+    "landlocked": false,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XAF",
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "callingCode": "+241",
+    "tld": [
+      ".ga"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "GM",
+    "cca3": "GMB",
+    "ccn3": "270",
+    "nameEn": "Gambia",
+    "officialNameEn": "Republic of the Gambia",
+    "nameBn": "গাম্বিয়া",
+    "flag": "🇬🇲",
+    "capitalEn": "Banjul",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "areaKm2": 10689,
+    "latlng": [
+      13.46666666,
+      -16.56666666
+    ],
+    "borders": [
+      "SEN"
+    ],
+    "landlocked": false,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "GMD",
+        "name": "dalasi",
+        "symbol": "D"
+      }
+    ],
+    "callingCode": "+220",
+    "tld": [
+      ".gm"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "GE",
+    "cca3": "GEO",
+    "ccn3": "268",
+    "nameEn": "Georgia",
+    "officialNameEn": "Georgia",
+    "nameBn": "জর্জিয়া",
+    "flag": "🇬🇪",
+    "capitalEn": "Tbilisi",
+    "capitalBn": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "areaKm2": 69700,
+    "latlng": [
+      42,
+      43.5
+    ],
+    "borders": [
+      "ARM",
+      "AZE",
+      "RUS",
+      "TUR"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Georgian"
+    ],
+    "currencies": [
+      {
+        "code": "GEL",
+        "name": "lari",
+        "symbol": "₾"
+      }
+    ],
+    "callingCode": "+995",
+    "tld": [
+      ".ge"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "DE",
+    "cca3": "DEU",
+    "ccn3": "276",
+    "nameEn": "Germany",
+    "officialNameEn": "Federal Republic of Germany",
+    "nameBn": "জার্মানি",
+    "flag": "🇩🇪",
+    "capitalEn": "Berlin",
+    "capitalBn": "বার্লিন",
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "areaKm2": 357114,
+    "latlng": [
+      51,
+      9
+    ],
+    "borders": [
+      "AUT",
+      "BEL",
+      "CZE",
+      "DNK",
+      "FRA",
+      "LUX",
+      "NLD",
+      "POL",
+      "CHE"
+    ],
+    "landlocked": false,
+    "languages": [
+      "German"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+49",
+    "tld": [
+      ".de"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "GH",
+    "cca3": "GHA",
+    "ccn3": "288",
+    "nameEn": "Ghana",
+    "officialNameEn": "Republic of Ghana",
+    "nameBn": "ঘানা",
+    "flag": "🇬🇭",
+    "capitalEn": "Accra",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "areaKm2": 238533,
+    "latlng": [
+      8,
+      -2
+    ],
+    "borders": [
+      "BFA",
+      "CIV",
+      "TGO"
+    ],
+    "landlocked": false,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "GHS",
+        "name": "Ghanaian cedi",
+        "symbol": "₵"
+      }
+    ],
+    "callingCode": "+233",
+    "tld": [
+      ".gh"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "GR",
+    "cca3": "GRC",
+    "ccn3": "300",
+    "nameEn": "Greece",
+    "officialNameEn": "Hellenic Republic",
+    "nameBn": "গ্রিস",
+    "flag": "🇬🇷",
+    "capitalEn": "Athens",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "areaKm2": 131990,
+    "latlng": [
+      39,
+      22
+    ],
+    "borders": [
+      "ALB",
+      "BGR",
+      "TUR",
+      "MKD"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Greek"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+30",
+    "tld": [
+      ".gr"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "GL",
+    "cca3": "GRL",
+    "ccn3": "304",
+    "nameEn": "Greenland",
+    "officialNameEn": "Greenland",
+    "nameBn": "গ্রিনল্যান্ড",
+    "flag": "🇬🇱",
+    "capitalEn": "Nuuk",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "North America",
+    "areaKm2": 2166086,
+    "latlng": [
+      72,
+      -40
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "Greenlandic"
+    ],
+    "currencies": [
+      {
+        "code": "DKK",
+        "name": "krone",
+        "symbol": "kr."
+      }
+    ],
+    "callingCode": "+299",
+    "tld": [
+      ".gl"
+    ],
+    "unMember": false,
+    "recognitionStatus": "territory",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "GD",
+    "cca3": "GRD",
+    "ccn3": "308",
+    "nameEn": "Grenada",
+    "officialNameEn": "Grenada",
+    "nameBn": null,
+    "flag": "🇬🇩",
+    "capitalEn": "St. George's",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "areaKm2": 344,
+    "latlng": [
+      12.11666666,
+      -61.66666666
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "XCD",
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+1473",
+    "tld": [
+      ".gd"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "GT",
+    "cca3": "GTM",
+    "ccn3": "320",
+    "nameEn": "Guatemala",
+    "officialNameEn": "Republic of Guatemala",
+    "nameBn": "গুয়াতেমালা",
+    "flag": "🇬🇹",
+    "capitalEn": "Guatemala City",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Central America",
+    "areaKm2": 108889,
+    "latlng": [
+      15.5,
+      -90.25
+    ],
+    "borders": [
+      "BLZ",
+      "SLV",
+      "HND",
+      "MEX"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "GTQ",
+        "name": "Guatemalan quetzal",
+        "symbol": "Q"
+      }
+    ],
+    "callingCode": "+502",
+    "tld": [
+      ".gt"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "GN",
+    "cca3": "GIN",
+    "ccn3": "324",
+    "nameEn": "Guinea",
+    "officialNameEn": "Republic of Guinea",
+    "nameBn": "গিনি",
+    "flag": "🇬🇳",
+    "capitalEn": "Conakry",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "areaKm2": 245857,
+    "latlng": [
+      11,
+      -10
+    ],
+    "borders": [
+      "CIV",
+      "GNB",
+      "LBR",
+      "MLI",
+      "SEN",
+      "SLE"
+    ],
+    "landlocked": false,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "GNF",
+        "name": "Guinean franc",
+        "symbol": "Fr"
+      }
+    ],
+    "callingCode": "+224",
+    "tld": [
+      ".gn"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "GW",
+    "cca3": "GNB",
+    "ccn3": "624",
+    "nameEn": "Guinea-Bissau",
+    "officialNameEn": "Republic of Guinea-Bissau",
+    "nameBn": null,
+    "flag": "🇬🇼",
+    "capitalEn": "Bissau",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "areaKm2": 36125,
+    "latlng": [
+      12,
+      -15
+    ],
+    "borders": [
+      "GIN",
+      "SEN"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Portuguese",
+      "Upper Guinea Creole"
+    ],
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "callingCode": "+245",
+    "tld": [
+      ".gw"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "GY",
+    "cca3": "GUY",
+    "ccn3": "328",
+    "nameEn": "Guyana",
+    "officialNameEn": "Co-operative Republic of Guyana",
+    "nameBn": "গায়ানা",
+    "flag": "🇬🇾",
+    "capitalEn": "Georgetown",
+    "capitalBn": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America",
+    "areaKm2": 214969,
+    "latlng": [
+      5,
+      -59
+    ],
+    "borders": [
+      "BRA",
+      "SUR",
+      "VEN"
+    ],
+    "landlocked": false,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "GYD",
+        "name": "Guyanese dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+592",
+    "tld": [
+      ".gy"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "HT",
+    "cca3": "HTI",
+    "ccn3": "332",
+    "nameEn": "Haiti",
+    "officialNameEn": "Republic of Haiti",
+    "nameBn": "হাইতি",
+    "flag": "🇭🇹",
+    "capitalEn": "Port-au-Prince",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "areaKm2": 27750,
+    "latlng": [
+      19,
+      -72.41666666
+    ],
+    "borders": [
+      "DOM"
+    ],
+    "landlocked": false,
+    "languages": [
+      "French",
+      "Haitian Creole"
+    ],
+    "currencies": [
+      {
+        "code": "HTG",
+        "name": "Haitian gourde",
+        "symbol": "G"
+      }
+    ],
+    "callingCode": "+509",
+    "tld": [
+      ".ht"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "HN",
+    "cca3": "HND",
+    "ccn3": "340",
+    "nameEn": "Honduras",
+    "officialNameEn": "Republic of Honduras",
+    "nameBn": "হন্ডুরাস",
+    "flag": "🇭🇳",
+    "capitalEn": "Tegucigalpa",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Central America",
+    "areaKm2": 112492,
+    "latlng": [
+      15,
+      -86.5
+    ],
+    "borders": [
+      "GTM",
+      "SLV",
+      "NIC"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "HNL",
+        "name": "Honduran lempira",
+        "symbol": "L"
+      }
+    ],
+    "callingCode": "+504",
+    "tld": [
+      ".hn"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "HU",
+    "cca3": "HUN",
+    "ccn3": "348",
+    "nameEn": "Hungary",
+    "officialNameEn": "Hungary",
+    "nameBn": "হাঙ্গেরি",
+    "flag": "🇭🇺",
+    "capitalEn": "Budapest",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "areaKm2": 93028,
+    "latlng": [
+      47,
+      20
+    ],
+    "borders": [
+      "AUT",
+      "HRV",
+      "ROU",
+      "SRB",
+      "SVK",
+      "SVN",
+      "UKR"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Hungarian"
+    ],
+    "currencies": [
+      {
+        "code": "HUF",
+        "name": "Hungarian forint",
+        "symbol": "Ft"
+      }
+    ],
+    "callingCode": "+36",
+    "tld": [
+      ".hu"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "IS",
+    "cca3": "ISL",
+    "ccn3": "352",
+    "nameEn": "Iceland",
+    "officialNameEn": "Iceland",
+    "nameBn": "আইসল্যান্ড",
+    "flag": "🇮🇸",
+    "capitalEn": "Reykjavik",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "areaKm2": 103000,
+    "latlng": [
+      65,
+      -18
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "Icelandic"
+    ],
+    "currencies": [
+      {
+        "code": "ISK",
+        "name": "Icelandic króna",
+        "symbol": "kr"
+      }
+    ],
+    "callingCode": "+354",
+    "tld": [
+      ".is"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "IN",
+    "cca3": "IND",
+    "ccn3": "356",
+    "nameEn": "India",
+    "officialNameEn": "Republic of India",
+    "nameBn": "ভারত",
+    "flag": "🇮🇳",
+    "capitalEn": "New Delhi",
+    "capitalBn": "নয়াদিল্লি",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "areaKm2": 3287590,
+    "latlng": [
+      20,
+      77
+    ],
+    "borders": [
+      "BGD",
+      "BTN",
+      "MMR",
+      "CHN",
+      "NPL",
+      "PAK"
+    ],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "Hindi",
+      "Tamil"
+    ],
+    "currencies": [
+      {
+        "code": "INR",
+        "name": "Indian rupee",
+        "symbol": "₹"
+      }
+    ],
+    "callingCode": "+91",
+    "tld": [
+      ".in"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "ID",
+    "cca3": "IDN",
+    "ccn3": "360",
+    "nameEn": "Indonesia",
+    "officialNameEn": "Republic of Indonesia",
+    "nameBn": "ইন্দোনেশিয়া",
+    "flag": "🇮🇩",
+    "capitalEn": "Jakarta",
+    "capitalBn": "জাকার্তা",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "areaKm2": 1904569,
+    "latlng": [
+      -5,
+      120
+    ],
+    "borders": [
+      "TLS",
+      "MYS",
+      "PNG"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Indonesian"
+    ],
+    "currencies": [
+      {
+        "code": "IDR",
+        "name": "Indonesian rupiah",
+        "symbol": "Rp"
+      }
+    ],
+    "callingCode": "+62",
+    "tld": [
+      ".id"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "IR",
+    "cca3": "IRN",
+    "ccn3": "364",
+    "nameEn": "Iran",
+    "officialNameEn": "Islamic Republic of Iran",
+    "nameBn": "ইরান",
+    "flag": "🇮🇷",
+    "capitalEn": "Tehran",
+    "capitalBn": "তেহরান",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "areaKm2": 1648195,
+    "latlng": [
+      32,
+      53
+    ],
+    "borders": [
+      "AFG",
+      "ARM",
+      "AZE",
+      "IRQ",
+      "PAK",
+      "TUR",
+      "TKM"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Persian (Farsi)"
+    ],
+    "currencies": [
+      {
+        "code": "IRR",
+        "name": "Iranian rial",
+        "symbol": "﷼"
+      }
+    ],
+    "callingCode": "+98",
+    "tld": [
+      ".ir",
+      "ایران."
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "IQ",
+    "cca3": "IRQ",
+    "ccn3": "368",
+    "nameEn": "Iraq",
+    "officialNameEn": "Republic of Iraq",
+    "nameBn": "ইরাক",
+    "flag": "🇮🇶",
+    "capitalEn": "Baghdad",
+    "capitalBn": "বাগদাদ",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "areaKm2": 438317,
+    "latlng": [
+      33,
+      44
+    ],
+    "borders": [
+      "IRN",
+      "JOR",
+      "KWT",
+      "SAU",
+      "SYR",
+      "TUR"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Arabic",
+      "Aramaic",
+      "Sorani"
+    ],
+    "currencies": [
+      {
+        "code": "IQD",
+        "name": "Iraqi dinar",
+        "symbol": "ع.د"
+      }
+    ],
+    "callingCode": "+964",
+    "tld": [
+      ".iq"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "IE",
+    "cca3": "IRL",
+    "ccn3": "372",
+    "nameEn": "Ireland",
+    "officialNameEn": "Republic of Ireland",
+    "nameBn": "আয়ারল্যান্ড",
+    "flag": "🇮🇪",
+    "capitalEn": "Dublin",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "areaKm2": 70273,
+    "latlng": [
+      53,
+      -8
+    ],
+    "borders": [
+      "GBR"
+    ],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "Irish"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+353",
+    "tld": [
+      ".ie"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "IL",
+    "cca3": "ISR",
+    "ccn3": "376",
+    "nameEn": "Israel",
+    "officialNameEn": "State of Israel",
+    "nameBn": "ইসরায়েল",
+    "flag": "🇮🇱",
+    "capitalEn": "Jerusalem",
+    "capitalBn": "জেরুজালেম",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "areaKm2": 20770,
+    "latlng": [
+      31.47,
+      35.13
+    ],
+    "borders": [
+      "EGY",
+      "JOR",
+      "LBN",
+      "PSE",
+      "SYR"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Arabic",
+      "Hebrew"
+    ],
+    "currencies": [
+      {
+        "code": "ILS",
+        "name": "Israeli new shekel",
+        "symbol": "₪"
+      }
+    ],
+    "callingCode": "+972",
+    "tld": [
+      ".il"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "IT",
+    "cca3": "ITA",
+    "ccn3": "380",
+    "nameEn": "Italy",
+    "officialNameEn": "Italian Republic",
+    "nameBn": "ইতালি",
+    "flag": "🇮🇹",
+    "capitalEn": "Rome",
+    "capitalBn": "রোম",
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "areaKm2": 301336,
+    "latlng": [
+      42.83333333,
+      12.83333333
+    ],
+    "borders": [
+      "AUT",
+      "FRA",
+      "SMR",
+      "SVN",
+      "CHE",
+      "VAT"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Italian"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+39",
+    "tld": [
+      ".it"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "CI",
+    "cca3": "CIV",
+    "ccn3": "384",
+    "nameEn": "Ivory Coast",
+    "officialNameEn": "Republic of Côte d'Ivoire",
+    "nameBn": "আইভরি কোস্ট",
+    "flag": "🇨🇮",
+    "capitalEn": "Yamoussoukro",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "areaKm2": 322463,
+    "latlng": [
+      8,
+      -5
+    ],
+    "borders": [
+      "BFA",
+      "GHA",
+      "GIN",
+      "LBR",
+      "MLI"
+    ],
+    "landlocked": false,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "callingCode": "+225",
+    "tld": [
+      ".ci"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "JM",
+    "cca3": "JAM",
+    "ccn3": "388",
+    "nameEn": "Jamaica",
+    "officialNameEn": "Jamaica",
+    "nameBn": "জ্যামাইকা",
+    "flag": "🇯🇲",
+    "capitalEn": "Kingston",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "areaKm2": 10991,
+    "latlng": [
+      18.25,
+      -77.5
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "Jamaican Patois"
+    ],
+    "currencies": [
+      {
+        "code": "JMD",
+        "name": "Jamaican dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+1876",
+    "tld": [
+      ".jm"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "JP",
+    "cca3": "JPN",
+    "ccn3": "392",
+    "nameEn": "Japan",
+    "officialNameEn": "Japan",
+    "nameBn": "জাপান",
+    "flag": "🇯🇵",
+    "capitalEn": "Tokyo",
+    "capitalBn": "টোকিও",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "areaKm2": 377930,
+    "latlng": [
+      36,
+      138
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "Japanese"
+    ],
+    "currencies": [
+      {
+        "code": "JPY",
+        "name": "Japanese yen",
+        "symbol": "¥"
+      }
+    ],
+    "callingCode": "+81",
+    "tld": [
+      ".jp",
+      ".みんな"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "JO",
+    "cca3": "JOR",
+    "ccn3": "400",
+    "nameEn": "Jordan",
+    "officialNameEn": "Hashemite Kingdom of Jordan",
+    "nameBn": "জর্ডান",
+    "flag": "🇯🇴",
+    "capitalEn": "Amman",
+    "capitalBn": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "areaKm2": 89342,
+    "latlng": [
+      31,
+      36
+    ],
+    "borders": [
+      "IRQ",
+      "ISR",
+      "PSE",
+      "SAU",
+      "SYR"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "JOD",
+        "name": "Jordanian dinar",
+        "symbol": "د.ا"
+      }
+    ],
+    "callingCode": "+962",
+    "tld": [
+      ".jo",
+      "الاردن."
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "KZ",
+    "cca3": "KAZ",
+    "ccn3": "398",
+    "nameEn": "Kazakhstan",
+    "officialNameEn": "Republic of Kazakhstan",
+    "nameBn": "কাজাখস্তান",
+    "flag": "🇰🇿",
+    "capitalEn": "Astana",
+    "capitalBn": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "areaKm2": 2724900,
+    "latlng": [
+      48,
+      68
+    ],
+    "borders": [
+      "CHN",
+      "KGZ",
+      "RUS",
+      "TKM",
+      "UZB"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Kazakh",
+      "Russian"
+    ],
+    "currencies": [
+      {
+        "code": "KZT",
+        "name": "Kazakhstani tenge",
+        "symbol": "₸"
+      }
+    ],
+    "callingCode": "+7",
+    "tld": [
+      ".kz",
+      ".қаз"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "KE",
+    "cca3": "KEN",
+    "ccn3": "404",
+    "nameEn": "Kenya",
+    "officialNameEn": "Republic of Kenya",
+    "nameBn": "কেনিয়া",
+    "flag": "🇰🇪",
+    "capitalEn": "Nairobi",
+    "capitalBn": "নাইরোবি",
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "areaKm2": 580367,
+    "latlng": [
+      1,
+      38
+    ],
+    "borders": [
+      "ETH",
+      "SOM",
+      "SSD",
+      "TZA",
+      "UGA"
+    ],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "currencies": [
+      {
+        "code": "KES",
+        "name": "Kenyan shilling",
+        "symbol": "Sh"
+      }
+    ],
+    "callingCode": "+254",
+    "tld": [
+      ".ke"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "KI",
+    "cca3": "KIR",
+    "ccn3": "296",
+    "nameEn": "Kiribati",
+    "officialNameEn": "Independent and Sovereign Republic of Kiribati",
+    "nameBn": null,
+    "flag": "🇰🇮",
+    "capitalEn": "South Tarawa",
+    "capitalBn": null,
+    "continent": "Australia/Oceania",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "areaKm2": 811,
+    "latlng": [
+      1.41666666,
+      173
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "Gilbertese"
+    ],
+    "currencies": [
+      {
+        "code": "AUD",
+        "name": "Australian dollar",
+        "symbol": "$"
+      },
+      {
+        "code": "KID",
+        "name": "Kiribati dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+686",
+    "tld": [
+      ".ki"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "XK",
+    "cca3": "UNK",
+    "ccn3": null,
+    "nameEn": "Kosovo",
+    "officialNameEn": "Republic of Kosovo",
+    "nameBn": "কসোভো",
+    "flag": "🇽🇰",
+    "capitalEn": "Pristina",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "areaKm2": 10908,
+    "latlng": [
+      42.666667,
+      21.166667
+    ],
+    "borders": [
+      "ALB",
+      "MKD",
+      "MNE",
+      "SRB"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Albanian",
+      "Serbian"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+383",
+    "tld": [
+      ".xk"
+    ],
+    "unMember": false,
+    "recognitionStatus": "disputed",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "KW",
+    "cca3": "KWT",
+    "ccn3": "414",
+    "nameEn": "Kuwait",
+    "officialNameEn": "State of Kuwait",
+    "nameBn": "কুয়েত",
+    "flag": "🇰🇼",
+    "capitalEn": "Kuwait City",
+    "capitalBn": "কুয়েত সিটি",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "areaKm2": 17818,
+    "latlng": [
+      29.5,
+      45.75
+    ],
+    "borders": [
+      "IRQ",
+      "SAU"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "KWD",
+        "name": "Kuwaiti dinar",
+        "symbol": "د.ك"
+      }
+    ],
+    "callingCode": "+965",
+    "tld": [
+      ".kw"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "KG",
+    "cca3": "KGZ",
+    "ccn3": "417",
+    "nameEn": "Kyrgyzstan",
+    "officialNameEn": "Kyrgyz Republic",
+    "nameBn": "কিরগিজস্তান",
+    "flag": "🇰🇬",
+    "capitalEn": "Bishkek",
+    "capitalBn": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "areaKm2": 199951,
+    "latlng": [
+      41,
+      75
+    ],
+    "borders": [
+      "CHN",
+      "KAZ",
+      "TJK",
+      "UZB"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Kyrgyz",
+      "Russian"
+    ],
+    "currencies": [
+      {
+        "code": "KGS",
+        "name": "Kyrgyzstani som",
+        "symbol": "с"
+      }
+    ],
+    "callingCode": "+996",
+    "tld": [
+      ".kg"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "LA",
+    "cca3": "LAO",
+    "ccn3": "418",
+    "nameEn": "Laos",
+    "officialNameEn": "Lao People's Democratic Republic",
+    "nameBn": "লাওস",
+    "flag": "🇱🇦",
+    "capitalEn": "Vientiane",
+    "capitalBn": "ভিয়েনতিয়েন",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "areaKm2": 236800,
+    "latlng": [
+      18,
+      105
+    ],
+    "borders": [
+      "MMR",
+      "KHM",
+      "CHN",
+      "THA",
+      "VNM"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Lao"
+    ],
+    "currencies": [
+      {
+        "code": "LAK",
+        "name": "Lao kip",
+        "symbol": "₭"
+      }
+    ],
+    "callingCode": "+856",
+    "tld": [
+      ".la"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "LV",
+    "cca3": "LVA",
+    "ccn3": "428",
+    "nameEn": "Latvia",
+    "officialNameEn": "Republic of Latvia",
+    "nameBn": "লাটভিয়া",
+    "flag": "🇱🇻",
+    "capitalEn": "Riga",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "areaKm2": 64559,
+    "latlng": [
+      57,
+      25
+    ],
+    "borders": [
+      "BLR",
+      "EST",
+      "LTU",
+      "RUS"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Latvian"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+371",
+    "tld": [
+      ".lv"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "LB",
+    "cca3": "LBN",
+    "ccn3": "422",
+    "nameEn": "Lebanon",
+    "officialNameEn": "Lebanese Republic",
+    "nameBn": "লেবানন",
+    "flag": "🇱🇧",
+    "capitalEn": "Beirut",
+    "capitalBn": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "areaKm2": 10452,
+    "latlng": [
+      33.83333333,
+      35.83333333
+    ],
+    "borders": [
+      "ISR",
+      "SYR"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "LBP",
+        "name": "Lebanese pound",
+        "symbol": "ل.ل"
+      }
+    ],
+    "callingCode": "+961",
+    "tld": [
+      ".lb"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "LS",
+    "cca3": "LSO",
+    "ccn3": "426",
+    "nameEn": "Lesotho",
+    "officialNameEn": "Kingdom of Lesotho",
+    "nameBn": null,
+    "flag": "🇱🇸",
+    "capitalEn": "Maseru",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "areaKm2": 30355,
+    "latlng": [
+      -29.5,
+      28.5
+    ],
+    "borders": [
+      "ZAF"
+    ],
+    "landlocked": true,
+    "languages": [
+      "English",
+      "Sotho"
+    ],
+    "currencies": [
+      {
+        "code": "LSL",
+        "name": "Lesotho loti",
+        "symbol": "L"
+      },
+      {
+        "code": "ZAR",
+        "name": "South African rand",
+        "symbol": "R"
+      }
+    ],
+    "callingCode": "+266",
+    "tld": [
+      ".ls"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "LR",
+    "cca3": "LBR",
+    "ccn3": "430",
+    "nameEn": "Liberia",
+    "officialNameEn": "Republic of Liberia",
+    "nameBn": "লাইবেরিয়া",
+    "flag": "🇱🇷",
+    "capitalEn": "Monrovia",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "areaKm2": 111369,
+    "latlng": [
+      6.5,
+      -9.5
+    ],
+    "borders": [
+      "GIN",
+      "CIV",
+      "SLE"
+    ],
+    "landlocked": false,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "LRD",
+        "name": "Liberian dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+231",
+    "tld": [
+      ".lr"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "LY",
+    "cca3": "LBY",
+    "ccn3": "434",
+    "nameEn": "Libya",
+    "officialNameEn": "State of Libya",
+    "nameBn": "লিবিয়া",
+    "flag": "🇱🇾",
+    "capitalEn": "Tripoli",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "areaKm2": 1759540,
+    "latlng": [
+      25,
+      17
+    ],
+    "borders": [
+      "DZA",
+      "TCD",
+      "EGY",
+      "NER",
+      "SDN",
+      "TUN"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "LYD",
+        "name": "Libyan dinar",
+        "symbol": "ل.د"
+      }
+    ],
+    "callingCode": "+218",
+    "tld": [
+      ".ly"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "LI",
+    "cca3": "LIE",
+    "ccn3": "438",
+    "nameEn": "Liechtenstein",
+    "officialNameEn": "Principality of Liechtenstein",
+    "nameBn": null,
+    "flag": "🇱🇮",
+    "capitalEn": "Vaduz",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "areaKm2": 160,
+    "latlng": [
+      47.26666666,
+      9.53333333
+    ],
+    "borders": [
+      "AUT",
+      "CHE"
+    ],
+    "landlocked": true,
+    "languages": [
+      "German"
+    ],
+    "currencies": [
+      {
+        "code": "CHF",
+        "name": "Swiss franc",
+        "symbol": "Fr"
+      }
+    ],
+    "callingCode": "+423",
+    "tld": [
+      ".li"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "LT",
+    "cca3": "LTU",
+    "ccn3": "440",
+    "nameEn": "Lithuania",
+    "officialNameEn": "Republic of Lithuania",
+    "nameBn": "লিথুয়ানিয়া",
+    "flag": "🇱🇹",
+    "capitalEn": "Vilnius",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "areaKm2": 65300,
+    "latlng": [
+      56,
+      24
+    ],
+    "borders": [
+      "BLR",
+      "LVA",
+      "POL",
+      "RUS"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Lithuanian"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+370",
+    "tld": [
+      ".lt"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "LU",
+    "cca3": "LUX",
+    "ccn3": "442",
+    "nameEn": "Luxembourg",
+    "officialNameEn": "Grand Duchy of Luxembourg",
+    "nameBn": "লুক্সেমবার্গ",
+    "flag": "🇱🇺",
+    "capitalEn": "Luxembourg",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "areaKm2": 2586,
+    "latlng": [
+      49.75,
+      6.16666666
+    ],
+    "borders": [
+      "BEL",
+      "FRA",
+      "DEU"
+    ],
+    "landlocked": true,
+    "languages": [
+      "German",
+      "French",
+      "Luxembourgish"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+352",
+    "tld": [
+      ".lu"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "MG",
+    "cca3": "MDG",
+    "ccn3": "450",
+    "nameEn": "Madagascar",
+    "officialNameEn": "Republic of Madagascar",
+    "nameBn": "মাদাগাস্কার",
+    "flag": "🇲🇬",
+    "capitalEn": "Antananarivo",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "areaKm2": 587041,
+    "latlng": [
+      -20,
+      47
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "French",
+      "Malagasy"
+    ],
+    "currencies": [
+      {
+        "code": "MGA",
+        "name": "Malagasy ariary",
+        "symbol": "Ar"
+      }
+    ],
+    "callingCode": "+261",
+    "tld": [
+      ".mg"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "MW",
+    "cca3": "MWI",
+    "ccn3": "454",
+    "nameEn": "Malawi",
+    "officialNameEn": "Republic of Malawi",
+    "nameBn": "মালাউই",
+    "flag": "🇲🇼",
+    "capitalEn": "Lilongwe",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "areaKm2": 118484,
+    "latlng": [
+      -13.5,
+      34
+    ],
+    "borders": [
+      "MOZ",
+      "TZA",
+      "ZMB"
+    ],
+    "landlocked": true,
+    "languages": [
+      "English",
+      "Chewa"
+    ],
+    "currencies": [
+      {
+        "code": "MWK",
+        "name": "Malawian kwacha",
+        "symbol": "MK"
+      }
+    ],
+    "callingCode": "+265",
+    "tld": [
+      ".mw"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "MY",
+    "cca3": "MYS",
+    "ccn3": "458",
+    "nameEn": "Malaysia",
+    "officialNameEn": "Malaysia",
+    "nameBn": "মালয়েশিয়া",
+    "flag": "🇲🇾",
+    "capitalEn": "Kuala Lumpur",
+    "capitalBn": "কুয়ালালামপুর",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "areaKm2": 330803,
+    "latlng": [
+      2.5,
+      112.5
+    ],
+    "borders": [
+      "BRN",
+      "IDN",
+      "THA"
+    ],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "Malay"
+    ],
+    "currencies": [
+      {
+        "code": "MYR",
+        "name": "Malaysian ringgit",
+        "symbol": "RM"
+      }
+    ],
+    "callingCode": "+60",
+    "tld": [
+      ".my"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "MV",
+    "cca3": "MDV",
+    "ccn3": "462",
+    "nameEn": "Maldives",
+    "officialNameEn": "Republic of the Maldives",
+    "nameBn": "মালদ্বীপ",
+    "flag": "🇲🇻",
+    "capitalEn": "Malé",
+    "capitalBn": "মালে",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "areaKm2": 300,
+    "latlng": [
+      3.25,
+      73
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "Maldivian"
+    ],
+    "currencies": [
+      {
+        "code": "MVR",
+        "name": "Maldivian rufiyaa",
+        "symbol": ".ރ"
+      }
+    ],
+    "callingCode": "+960",
+    "tld": [
+      ".mv"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "ML",
+    "cca3": "MLI",
+    "ccn3": "466",
+    "nameEn": "Mali",
+    "officialNameEn": "Republic of Mali",
+    "nameBn": "মালি",
+    "flag": "🇲🇱",
+    "capitalEn": "Bamako",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "areaKm2": 1240192,
+    "latlng": [
+      17,
+      -4
+    ],
+    "borders": [
+      "DZA",
+      "BFA",
+      "GIN",
+      "CIV",
+      "MRT",
+      "NER",
+      "SEN"
+    ],
+    "landlocked": true,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "callingCode": "+223",
+    "tld": [
+      ".ml"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "MT",
+    "cca3": "MLT",
+    "ccn3": "470",
+    "nameEn": "Malta",
+    "officialNameEn": "Republic of Malta",
+    "nameBn": "মাল্টা",
+    "flag": "🇲🇹",
+    "capitalEn": "Valletta",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "areaKm2": 316,
+    "latlng": [
+      35.83333333,
+      14.58333333
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "Maltese"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+356",
+    "tld": [
+      ".mt"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "MH",
+    "cca3": "MHL",
+    "ccn3": "584",
+    "nameEn": "Marshall Islands",
+    "officialNameEn": "Republic of the Marshall Islands",
+    "nameBn": null,
+    "flag": "🇲🇭",
+    "capitalEn": "Majuro",
+    "capitalBn": null,
+    "continent": "Australia/Oceania",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "areaKm2": 181,
+    "latlng": [
+      9,
+      168
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "Marshallese"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+692",
+    "tld": [
+      ".mh"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "MR",
+    "cca3": "MRT",
+    "ccn3": "478",
+    "nameEn": "Mauritania",
+    "officialNameEn": "Islamic Republic of Mauritania",
+    "nameBn": "মৌরিতানিয়া",
+    "flag": "🇲🇷",
+    "capitalEn": "Nouakchott",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "areaKm2": 1030700,
+    "latlng": [
+      20,
+      -12
+    ],
+    "borders": [
+      "DZA",
+      "MLI",
+      "SEN",
+      "ESH"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "MRU",
+        "name": "Mauritanian ouguiya",
+        "symbol": "UM"
+      }
+    ],
+    "callingCode": "+222",
+    "tld": [
+      ".mr"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "MU",
+    "cca3": "MUS",
+    "ccn3": "480",
+    "nameEn": "Mauritius",
+    "officialNameEn": "Republic of Mauritius",
+    "nameBn": null,
+    "flag": "🇲🇺",
+    "capitalEn": "Port Louis",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "areaKm2": 2040,
+    "latlng": [
+      -20.28333333,
+      57.55
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "French",
+      "Mauritian Creole"
+    ],
+    "currencies": [
+      {
+        "code": "MUR",
+        "name": "Mauritian rupee",
+        "symbol": "₨"
+      }
+    ],
+    "callingCode": "+230",
+    "tld": [
+      ".mu"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "MX",
+    "cca3": "MEX",
+    "ccn3": "484",
+    "nameEn": "Mexico",
+    "officialNameEn": "United Mexican States",
+    "nameBn": "মেক্সিকো",
+    "flag": "🇲🇽",
+    "capitalEn": "Mexico City",
+    "capitalBn": "মেক্সিকো সিটি",
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "North America",
+    "areaKm2": 1964375,
+    "latlng": [
+      23,
+      -102
+    ],
+    "borders": [
+      "BLZ",
+      "GTM",
+      "USA"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "MXN",
+        "name": "Mexican peso",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+52",
+    "tld": [
+      ".mx"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "FM",
+    "cca3": "FSM",
+    "ccn3": "583",
+    "nameEn": "Micronesia",
+    "officialNameEn": "Federated States of Micronesia",
+    "nameBn": null,
+    "flag": "🇫🇲",
+    "capitalEn": "Palikir",
+    "capitalBn": null,
+    "continent": "Australia/Oceania",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "areaKm2": 702,
+    "latlng": [
+      6.91666666,
+      158.25
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English"
+    ],
+    "currencies": [],
+    "callingCode": "+691",
+    "tld": [
+      ".fm"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "MD",
+    "cca3": "MDA",
+    "ccn3": "498",
+    "nameEn": "Moldova",
+    "officialNameEn": "Republic of Moldova",
+    "nameBn": "মলদোভা",
+    "flag": "🇲🇩",
+    "capitalEn": "Chișinău",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "areaKm2": 33846,
+    "latlng": [
+      47,
+      29
+    ],
+    "borders": [
+      "ROU",
+      "UKR"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Moldavian"
+    ],
+    "currencies": [
+      {
+        "code": "MDL",
+        "name": "Moldovan leu",
+        "symbol": "L"
+      }
+    ],
+    "callingCode": "+373",
+    "tld": [
+      ".md"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "MC",
+    "cca3": "MCO",
+    "ccn3": "492",
+    "nameEn": "Monaco",
+    "officialNameEn": "Principality of Monaco",
+    "nameBn": null,
+    "flag": "🇲🇨",
+    "capitalEn": "Monaco",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "areaKm2": 2.02,
+    "latlng": [
+      43.73333333,
+      7.4
+    ],
+    "borders": [
+      "FRA"
+    ],
+    "landlocked": false,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+377",
+    "tld": [
+      ".mc"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "MN",
+    "cca3": "MNG",
+    "ccn3": "496",
+    "nameEn": "Mongolia",
+    "officialNameEn": "Mongolia",
+    "nameBn": "মঙ্গোলিয়া",
+    "flag": "🇲🇳",
+    "capitalEn": "Ulan Bator",
+    "capitalBn": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "areaKm2": 1564110,
+    "latlng": [
+      46,
+      105
+    ],
+    "borders": [
+      "CHN",
+      "RUS"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Mongolian"
+    ],
+    "currencies": [
+      {
+        "code": "MNT",
+        "name": "Mongolian tögrög",
+        "symbol": "₮"
+      }
+    ],
+    "callingCode": "+976",
+    "tld": [
+      ".mn"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "ME",
+    "cca3": "MNE",
+    "ccn3": "499",
+    "nameEn": "Montenegro",
+    "officialNameEn": "Montenegro",
+    "nameBn": "মন্টেনেগ্রো",
+    "flag": "🇲🇪",
+    "capitalEn": "Podgorica",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "areaKm2": 13812,
+    "latlng": [
+      42.5,
+      19.3
+    ],
+    "borders": [
+      "ALB",
+      "BIH",
+      "HRV",
+      "UNK",
+      "SRB"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Montenegrin"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+382",
+    "tld": [
+      ".me"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "MA",
+    "cca3": "MAR",
+    "ccn3": "504",
+    "nameEn": "Morocco",
+    "officialNameEn": "Kingdom of Morocco",
+    "nameBn": "মরক্কো",
+    "flag": "🇲🇦",
+    "capitalEn": "Rabat",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "areaKm2": 446550,
+    "latlng": [
+      32,
+      -5
+    ],
+    "borders": [
+      "DZA",
+      "ESH",
+      "ESP"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Arabic",
+      "Berber"
+    ],
+    "currencies": [
+      {
+        "code": "MAD",
+        "name": "Moroccan dirham",
+        "symbol": "د.م."
+      }
+    ],
+    "callingCode": "+212",
+    "tld": [
+      ".ma",
+      "المغرب."
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "MZ",
+    "cca3": "MOZ",
+    "ccn3": "508",
+    "nameEn": "Mozambique",
+    "officialNameEn": "Republic of Mozambique",
+    "nameBn": "মোজাম্বিক",
+    "flag": "🇲🇿",
+    "capitalEn": "Maputo",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "areaKm2": 801590,
+    "latlng": [
+      -18.25,
+      35
+    ],
+    "borders": [
+      "MWI",
+      "ZAF",
+      "SWZ",
+      "TZA",
+      "ZMB",
+      "ZWE"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Portuguese"
+    ],
+    "currencies": [
+      {
+        "code": "MZN",
+        "name": "Mozambican metical",
+        "symbol": "MT"
+      }
+    ],
+    "callingCode": "+258",
+    "tld": [
+      ".mz"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "MM",
+    "cca3": "MMR",
+    "ccn3": "104",
+    "nameEn": "Myanmar",
+    "officialNameEn": "Republic of the Union of Myanmar",
+    "nameBn": "মিয়ানমার",
+    "flag": "🇲🇲",
+    "capitalEn": "Naypyidaw",
+    "capitalBn": "নেপিডো",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "areaKm2": 676578,
+    "latlng": [
+      22,
+      98
+    ],
+    "borders": [
+      "BGD",
+      "CHN",
+      "IND",
+      "LAO",
+      "THA"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Burmese"
+    ],
+    "currencies": [
+      {
+        "code": "MMK",
+        "name": "Burmese kyat",
+        "symbol": "Ks"
+      }
+    ],
+    "callingCode": "+95",
+    "tld": [
+      ".mm"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "NA",
+    "cca3": "NAM",
+    "ccn3": "516",
+    "nameEn": "Namibia",
+    "officialNameEn": "Republic of Namibia",
+    "nameBn": "নামিবিয়া",
+    "flag": "🇳🇦",
+    "capitalEn": "Windhoek",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "areaKm2": 825615,
+    "latlng": [
+      -22,
+      17
+    ],
+    "borders": [
+      "AGO",
+      "BWA",
+      "ZAF",
+      "ZMB"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Afrikaans",
+      "German",
+      "English",
+      "Herero",
+      "Khoekhoe",
+      "Kwangali",
+      "Lozi",
+      "Ndonga",
+      "Tswana"
+    ],
+    "currencies": [
+      {
+        "code": "NAD",
+        "name": "Namibian dollar",
+        "symbol": "$"
+      },
+      {
+        "code": "ZAR",
+        "name": "South African rand",
+        "symbol": "R"
+      }
+    ],
+    "callingCode": "+264",
+    "tld": [
+      ".na"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "NR",
+    "cca3": "NRU",
+    "ccn3": "520",
+    "nameEn": "Nauru",
+    "officialNameEn": "Republic of Nauru",
+    "nameBn": null,
+    "flag": "🇳🇷",
+    "capitalEn": "Yaren",
+    "capitalBn": null,
+    "continent": "Australia/Oceania",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "areaKm2": 21,
+    "latlng": [
+      -0.53333333,
+      166.91666666
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "Nauru"
+    ],
+    "currencies": [
+      {
+        "code": "AUD",
+        "name": "Australian dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+674",
+    "tld": [
+      ".nr"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "NP",
+    "cca3": "NPL",
+    "ccn3": "524",
+    "nameEn": "Nepal",
+    "officialNameEn": "Federal Democratic Republic of Nepal",
+    "nameBn": "নেপাল",
+    "flag": "🇳🇵",
+    "capitalEn": "Kathmandu",
+    "capitalBn": "কাঠমান্ডু",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "areaKm2": 147181,
+    "latlng": [
+      28,
+      84
+    ],
+    "borders": [
+      "CHN",
+      "IND"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Nepali"
+    ],
+    "currencies": [
+      {
+        "code": "NPR",
+        "name": "Nepalese rupee",
+        "symbol": "₨"
+      }
+    ],
+    "callingCode": "+977",
+    "tld": [
+      ".np"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "NL",
+    "cca3": "NLD",
+    "ccn3": "528",
+    "nameEn": "Netherlands",
+    "officialNameEn": "Kingdom of the Netherlands",
+    "nameBn": "নেদারল্যান্ডস",
+    "flag": "🇳🇱",
+    "capitalEn": "Amsterdam",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "areaKm2": 41850,
+    "latlng": [
+      52.5,
+      5.75
+    ],
+    "borders": [
+      "BEL",
+      "DEU"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Dutch"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+31",
+    "tld": [
+      ".nl"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "NC",
+    "cca3": "NCL",
+    "ccn3": "540",
+    "nameEn": "New Caledonia",
+    "officialNameEn": "New Caledonia",
+    "nameBn": null,
+    "flag": "🇳🇨",
+    "capitalEn": "Nouméa",
+    "capitalBn": null,
+    "continent": "Australia/Oceania",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "areaKm2": 18575,
+    "latlng": [
+      -21.5,
+      165.5
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XPF",
+        "name": "CFP franc",
+        "symbol": "₣"
+      }
+    ],
+    "callingCode": "+687",
+    "tld": [
+      ".nc"
+    ],
+    "unMember": false,
+    "recognitionStatus": "territory",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "NZ",
+    "cca3": "NZL",
+    "ccn3": "554",
+    "nameEn": "New Zealand",
+    "officialNameEn": "New Zealand",
+    "nameBn": "নিউজিল্যান্ড",
+    "flag": "🇳🇿",
+    "capitalEn": "Wellington",
+    "capitalBn": "ওয়েলিংটন",
+    "continent": "Australia/Oceania",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "areaKm2": 270467,
+    "latlng": [
+      -41,
+      174
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "Māori",
+      "New Zealand Sign Language"
+    ],
+    "currencies": [
+      {
+        "code": "NZD",
+        "name": "New Zealand dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+64",
+    "tld": [
+      ".nz"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "NI",
+    "cca3": "NIC",
+    "ccn3": "558",
+    "nameEn": "Nicaragua",
+    "officialNameEn": "Republic of Nicaragua",
+    "nameBn": "নিকারাগুয়া",
+    "flag": "🇳🇮",
+    "capitalEn": "Managua",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Central America",
+    "areaKm2": 130373,
+    "latlng": [
+      13,
+      -85
+    ],
+    "borders": [
+      "CRI",
+      "HND"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "NIO",
+        "name": "Nicaraguan córdoba",
+        "symbol": "C$"
+      }
+    ],
+    "callingCode": "+505",
+    "tld": [
+      ".ni"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "NE",
+    "cca3": "NER",
+    "ccn3": "562",
+    "nameEn": "Niger",
+    "officialNameEn": "Republic of Niger",
+    "nameBn": "নাইজার",
+    "flag": "🇳🇪",
+    "capitalEn": "Niamey",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "areaKm2": 1267000,
+    "latlng": [
+      16,
+      8
+    ],
+    "borders": [
+      "DZA",
+      "BEN",
+      "BFA",
+      "TCD",
+      "LBY",
+      "MLI",
+      "NGA"
+    ],
+    "landlocked": true,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "callingCode": "+227",
+    "tld": [
+      ".ne"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "NG",
+    "cca3": "NGA",
+    "ccn3": "566",
+    "nameEn": "Nigeria",
+    "officialNameEn": "Federal Republic of Nigeria",
+    "nameBn": "নাইজেরিয়া",
+    "flag": "🇳🇬",
+    "capitalEn": "Abuja",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "areaKm2": 923768,
+    "latlng": [
+      10,
+      8
+    ],
+    "borders": [
+      "BEN",
+      "CMR",
+      "TCD",
+      "NER"
+    ],
+    "landlocked": false,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "NGN",
+        "name": "Nigerian naira",
+        "symbol": "₦"
+      }
+    ],
+    "callingCode": "+234",
+    "tld": [
+      ".ng"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "KP",
+    "cca3": "PRK",
+    "ccn3": "408",
+    "nameEn": "North Korea",
+    "officialNameEn": "Democratic People's Republic of Korea",
+    "nameBn": "উত্তর কোরিয়া",
+    "flag": "🇰🇵",
+    "capitalEn": "Pyongyang",
+    "capitalBn": "পিয়ংইয়ং",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "areaKm2": 120538,
+    "latlng": [
+      40,
+      127
+    ],
+    "borders": [
+      "CHN",
+      "KOR",
+      "RUS"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Korean"
+    ],
+    "currencies": [
+      {
+        "code": "KPW",
+        "name": "North Korean won",
+        "symbol": "₩"
+      }
+    ],
+    "callingCode": "+850",
+    "tld": [
+      ".kp"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "MK",
+    "cca3": "MKD",
+    "ccn3": "807",
+    "nameEn": "North Macedonia",
+    "officialNameEn": "Republic of North Macedonia",
+    "nameBn": "উত্তর ম্যাসেডোনিয়া",
+    "flag": "🇲🇰",
+    "capitalEn": "Skopje",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "areaKm2": 25713,
+    "latlng": [
+      41.83333333,
+      22
+    ],
+    "borders": [
+      "ALB",
+      "BGR",
+      "GRC",
+      "UNK",
+      "SRB"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Macedonian"
+    ],
+    "currencies": [
+      {
+        "code": "MKD",
+        "name": "denar",
+        "symbol": "den"
+      }
+    ],
+    "callingCode": "+389",
+    "tld": [
+      ".mk"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "NO",
+    "cca3": "NOR",
+    "ccn3": "578",
+    "nameEn": "Norway",
+    "officialNameEn": "Kingdom of Norway",
+    "nameBn": "নরওয়ে",
+    "flag": "🇳🇴",
+    "capitalEn": "Oslo",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "areaKm2": 323802,
+    "latlng": [
+      62,
+      10
+    ],
+    "borders": [
+      "FIN",
+      "SWE",
+      "RUS"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Norwegian Nynorsk",
+      "Norwegian Bokmål",
+      "Sami"
+    ],
+    "currencies": [
+      {
+        "code": "NOK",
+        "name": "Norwegian krone",
+        "symbol": "kr"
+      }
+    ],
+    "callingCode": "+47",
+    "tld": [
+      ".no"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "OM",
+    "cca3": "OMN",
+    "ccn3": "512",
+    "nameEn": "Oman",
+    "officialNameEn": "Sultanate of Oman",
+    "nameBn": "ওমান",
+    "flag": "🇴🇲",
+    "capitalEn": "Muscat",
+    "capitalBn": "মাস্কাট",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "areaKm2": 309500,
+    "latlng": [
+      21,
+      57
+    ],
+    "borders": [
+      "SAU",
+      "ARE",
+      "YEM"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "OMR",
+        "name": "Omani rial",
+        "symbol": "ر.ع."
+      }
+    ],
+    "callingCode": "+968",
+    "tld": [
+      ".om"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "PK",
+    "cca3": "PAK",
+    "ccn3": "586",
+    "nameEn": "Pakistan",
+    "officialNameEn": "Islamic Republic of Pakistan",
+    "nameBn": "পাকিস্তান",
+    "flag": "🇵🇰",
+    "capitalEn": "Islamabad",
+    "capitalBn": "ইসলামাবাদ",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "areaKm2": 881912,
+    "latlng": [
+      30,
+      70
+    ],
+    "borders": [
+      "AFG",
+      "CHN",
+      "IND",
+      "IRN"
+    ],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "currencies": [
+      {
+        "code": "PKR",
+        "name": "Pakistani rupee",
+        "symbol": "₨"
+      }
+    ],
+    "callingCode": "+92",
+    "tld": [
+      ".pk"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "PW",
+    "cca3": "PLW",
+    "ccn3": "585",
+    "nameEn": "Palau",
+    "officialNameEn": "Republic of Palau",
+    "nameBn": null,
+    "flag": "🇵🇼",
+    "capitalEn": "Ngerulmud",
+    "capitalBn": null,
+    "continent": "Australia/Oceania",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "areaKm2": 459,
+    "latlng": [
+      7.5,
+      134.5
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "Palauan"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+680",
+    "tld": [
+      ".pw"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "PS",
+    "cca3": "PSE",
+    "ccn3": "275",
+    "nameEn": "Palestine",
+    "officialNameEn": "State of Palestine",
+    "nameBn": "ফিলিস্তিন",
+    "flag": "🇵🇸",
+    "capitalEn": "Ramallah",
+    "capitalBn": "রামাল্লাহ",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "areaKm2": 6220,
+    "latlng": [
+      31.9,
+      35.2
+    ],
+    "borders": [
+      "ISR",
+      "EGY",
+      "JOR"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "EGP",
+        "name": "Egyptian pound",
+        "symbol": "E£"
+      },
+      {
+        "code": "ILS",
+        "name": "Israeli new shekel",
+        "symbol": "₪"
+      },
+      {
+        "code": "JOD",
+        "name": "Jordanian dinar",
+        "symbol": "JD"
+      }
+    ],
+    "callingCode": "+970",
+    "tld": [
+      ".ps",
+      "فلسطين."
+    ],
+    "unMember": false,
+    "recognitionStatus": "observer",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "PA",
+    "cca3": "PAN",
+    "ccn3": "591",
+    "nameEn": "Panama",
+    "officialNameEn": "Republic of Panama",
+    "nameBn": "পানামা",
+    "flag": "🇵🇦",
+    "capitalEn": "Panama City",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Central America",
+    "areaKm2": 75417,
+    "latlng": [
+      9,
+      -80
+    ],
+    "borders": [
+      "COL",
+      "CRI"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "PAB",
+        "name": "Panamanian balboa",
+        "symbol": "B/."
+      },
+      {
+        "code": "USD",
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+507",
+    "tld": [
+      ".pa"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "PG",
+    "cca3": "PNG",
+    "ccn3": "598",
+    "nameEn": "Papua New Guinea",
+    "officialNameEn": "Independent State of Papua New Guinea",
+    "nameBn": "পাপুয়া নিউ গিনি",
+    "flag": "🇵🇬",
+    "capitalEn": "Port Moresby",
+    "capitalBn": null,
+    "continent": "Australia/Oceania",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "areaKm2": 462840,
+    "latlng": [
+      -6,
+      147
+    ],
+    "borders": [
+      "IDN"
+    ],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "Hiri Motu",
+      "Tok Pisin"
+    ],
+    "currencies": [
+      {
+        "code": "PGK",
+        "name": "Papua New Guinean kina",
+        "symbol": "K"
+      }
+    ],
+    "callingCode": "+675",
+    "tld": [
+      ".pg"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "PY",
+    "cca3": "PRY",
+    "ccn3": "600",
+    "nameEn": "Paraguay",
+    "officialNameEn": "Republic of Paraguay",
+    "nameBn": "প্যারাগুয়ে",
+    "flag": "🇵🇾",
+    "capitalEn": "Asunción",
+    "capitalBn": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America",
+    "areaKm2": 406752,
+    "latlng": [
+      -23,
+      -58
+    ],
+    "borders": [
+      "ARG",
+      "BOL",
+      "BRA"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Guaraní",
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "PYG",
+        "name": "Paraguayan guaraní",
+        "symbol": "₲"
+      }
+    ],
+    "callingCode": "+595",
+    "tld": [
+      ".py"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "PE",
+    "cca3": "PER",
+    "ccn3": "604",
+    "nameEn": "Peru",
+    "officialNameEn": "Republic of Peru",
+    "nameBn": "পেরু",
+    "flag": "🇵🇪",
+    "capitalEn": "Lima",
+    "capitalBn": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America",
+    "areaKm2": 1285216,
+    "latlng": [
+      -10,
+      -76
+    ],
+    "borders": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "COL",
+      "ECU"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Aymara",
+      "Quechua",
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "PEN",
+        "name": "Peruvian sol",
+        "symbol": "S/."
+      }
+    ],
+    "callingCode": "+51",
+    "tld": [
+      ".pe"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "PH",
+    "cca3": "PHL",
+    "ccn3": "608",
+    "nameEn": "Philippines",
+    "officialNameEn": "Republic of the Philippines",
+    "nameBn": "ফিলিপাইন",
+    "flag": "🇵🇭",
+    "capitalEn": "Manila",
+    "capitalBn": "ম্যানিলা",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "areaKm2": 342353,
+    "latlng": [
+      13,
+      122
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "Filipino"
+    ],
+    "currencies": [
+      {
+        "code": "PHP",
+        "name": "Philippine peso",
+        "symbol": "₱"
+      }
+    ],
+    "callingCode": "+63",
+    "tld": [
+      ".ph"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "PL",
+    "cca3": "POL",
+    "ccn3": "616",
+    "nameEn": "Poland",
+    "officialNameEn": "Republic of Poland",
+    "nameBn": "পোল্যান্ড",
+    "flag": "🇵🇱",
+    "capitalEn": "Warsaw",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "areaKm2": 312679,
+    "latlng": [
+      52,
+      20
+    ],
+    "borders": [
+      "BLR",
+      "CZE",
+      "DEU",
+      "LTU",
+      "RUS",
+      "SVK",
+      "UKR"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Polish"
+    ],
+    "currencies": [
+      {
+        "code": "PLN",
+        "name": "Polish złoty",
+        "symbol": "zł"
+      }
+    ],
+    "callingCode": "+48",
+    "tld": [
+      ".pl"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "PT",
+    "cca3": "PRT",
+    "ccn3": "620",
+    "nameEn": "Portugal",
+    "officialNameEn": "Portuguese Republic",
+    "nameBn": "পর্তুগাল",
+    "flag": "🇵🇹",
+    "capitalEn": "Lisbon",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "areaKm2": 92090,
+    "latlng": [
+      39.5,
+      -8
+    ],
+    "borders": [
+      "ESP"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Portuguese"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+351",
+    "tld": [
+      ".pt"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "PR",
+    "cca3": "PRI",
+    "ccn3": "630",
+    "nameEn": "Puerto Rico",
+    "officialNameEn": "Commonwealth of Puerto Rico",
+    "nameBn": null,
+    "flag": "🇵🇷",
+    "capitalEn": "San Juan",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "areaKm2": 8870,
+    "latlng": [
+      18.25,
+      -66.5
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+1",
+    "tld": [
+      ".pr"
+    ],
+    "unMember": false,
+    "recognitionStatus": "territory",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "QA",
+    "cca3": "QAT",
+    "ccn3": "634",
+    "nameEn": "Qatar",
+    "officialNameEn": "State of Qatar",
+    "nameBn": "কাতার",
+    "flag": "🇶🇦",
+    "capitalEn": "Doha",
+    "capitalBn": "দোহা",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "areaKm2": 11586,
+    "latlng": [
+      25.5,
+      51.25
+    ],
+    "borders": [
+      "SAU"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "QAR",
+        "name": "Qatari riyal",
+        "symbol": "ر.ق"
+      }
+    ],
+    "callingCode": "+974",
+    "tld": [
+      ".qa",
+      "قطر."
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "CG",
+    "cca3": "COG",
+    "ccn3": "178",
+    "nameEn": "Republic of the Congo",
+    "officialNameEn": "Republic of the Congo",
+    "nameBn": "কঙ্গো প্রজাতন্ত্র",
+    "flag": "🇨🇬",
+    "capitalEn": "Brazzaville",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "areaKm2": 342000,
+    "latlng": [
+      -1,
+      15
+    ],
+    "borders": [
+      "AGO",
+      "CMR",
+      "CAF",
+      "COD",
+      "GAB"
+    ],
+    "landlocked": false,
+    "languages": [
+      "French",
+      "Kikongo",
+      "Lingala"
+    ],
+    "currencies": [
+      {
+        "code": "XAF",
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "callingCode": "+242",
+    "tld": [
+      ".cg"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "RO",
+    "cca3": "ROU",
+    "ccn3": "642",
+    "nameEn": "Romania",
+    "officialNameEn": "Romania",
+    "nameBn": "রোমানিয়া",
+    "flag": "🇷🇴",
+    "capitalEn": "Bucharest",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "areaKm2": 238391,
+    "latlng": [
+      46,
+      25
+    ],
+    "borders": [
+      "BGR",
+      "HUN",
+      "MDA",
+      "SRB",
+      "UKR"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Romanian"
+    ],
+    "currencies": [
+      {
+        "code": "RON",
+        "name": "Romanian leu",
+        "symbol": "lei"
+      }
+    ],
+    "callingCode": "+40",
+    "tld": [
+      ".ro"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "RU",
+    "cca3": "RUS",
+    "ccn3": "643",
+    "nameEn": "Russia",
+    "officialNameEn": "Russian Federation",
+    "nameBn": "রাশিয়া",
+    "flag": "🇷🇺",
+    "capitalEn": "Moscow",
+    "capitalBn": "মস্কো",
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "areaKm2": 17098242,
+    "latlng": [
+      60,
+      100
+    ],
+    "borders": [
+      "AZE",
+      "BLR",
+      "CHN",
+      "EST",
+      "FIN",
+      "GEO",
+      "KAZ",
+      "PRK",
+      "LVA",
+      "LTU",
+      "MNG",
+      "NOR",
+      "POL",
+      "UKR"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Russian"
+    ],
+    "currencies": [
+      {
+        "code": "RUB",
+        "name": "Russian ruble",
+        "symbol": "₽"
+      }
+    ],
+    "callingCode": "+7",
+    "tld": [
+      ".ru",
+      ".su",
+      ".рф"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "RW",
+    "cca3": "RWA",
+    "ccn3": "646",
+    "nameEn": "Rwanda",
+    "officialNameEn": "Republic of Rwanda",
+    "nameBn": "রুয়ান্ডা",
+    "flag": "🇷🇼",
+    "capitalEn": "Kigali",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "areaKm2": 26338,
+    "latlng": [
+      -2,
+      30
+    ],
+    "borders": [
+      "BDI",
+      "COD",
+      "TZA",
+      "UGA"
+    ],
+    "landlocked": true,
+    "languages": [
+      "English",
+      "French",
+      "Kinyarwanda"
+    ],
+    "currencies": [
+      {
+        "code": "RWF",
+        "name": "Rwandan franc",
+        "symbol": "Fr"
+      }
+    ],
+    "callingCode": "+250",
+    "tld": [
+      ".rw"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "KN",
+    "cca3": "KNA",
+    "ccn3": "659",
+    "nameEn": "Saint Kitts and Nevis",
+    "officialNameEn": "Federation of Saint Christopher and Nevis",
+    "nameBn": null,
+    "flag": "🇰🇳",
+    "capitalEn": "Basseterre",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "areaKm2": 261,
+    "latlng": [
+      17.33333333,
+      -62.75
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "XCD",
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+1869",
+    "tld": [
+      ".kn"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "LC",
+    "cca3": "LCA",
+    "ccn3": "662",
+    "nameEn": "Saint Lucia",
+    "officialNameEn": "Saint Lucia",
+    "nameBn": null,
+    "flag": "🇱🇨",
+    "capitalEn": "Castries",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "areaKm2": 616,
+    "latlng": [
+      13.88333333,
+      -60.96666666
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "XCD",
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+1758",
+    "tld": [
+      ".lc"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "VC",
+    "cca3": "VCT",
+    "ccn3": "670",
+    "nameEn": "Saint Vincent and the Grenadines",
+    "officialNameEn": "Saint Vincent and the Grenadines",
+    "nameBn": null,
+    "flag": "🇻🇨",
+    "capitalEn": "Kingstown",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "areaKm2": 389,
+    "latlng": [
+      13.25,
+      -61.2
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "XCD",
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+1784",
+    "tld": [
+      ".vc"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "WS",
+    "cca3": "WSM",
+    "ccn3": "882",
+    "nameEn": "Samoa",
+    "officialNameEn": "Independent State of Samoa",
+    "nameBn": null,
+    "flag": "🇼🇸",
+    "capitalEn": "Apia",
+    "capitalBn": null,
+    "continent": "Australia/Oceania",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "areaKm2": 2842,
+    "latlng": [
+      -13.58333333,
+      -172.33333333
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "Samoan"
+    ],
+    "currencies": [
+      {
+        "code": "WST",
+        "name": "Samoan tālā",
+        "symbol": "T"
+      }
+    ],
+    "callingCode": "+685",
+    "tld": [
+      ".ws"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "SM",
+    "cca3": "SMR",
+    "ccn3": "674",
+    "nameEn": "San Marino",
+    "officialNameEn": "Most Serene Republic of San Marino",
+    "nameBn": null,
+    "flag": "🇸🇲",
+    "capitalEn": "City of San Marino",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "areaKm2": 61,
+    "latlng": [
+      43.76666666,
+      12.41666666
+    ],
+    "borders": [
+      "ITA"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Italian"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+378",
+    "tld": [
+      ".sm"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "ST",
+    "cca3": "STP",
+    "ccn3": "678",
+    "nameEn": "São Tomé and Príncipe",
+    "officialNameEn": "Democratic Republic of São Tomé and Príncipe",
+    "nameBn": null,
+    "flag": "🇸🇹",
+    "capitalEn": "São Tomé",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "areaKm2": 964,
+    "latlng": [
+      1,
+      7
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "Portuguese"
+    ],
+    "currencies": [
+      {
+        "code": "STN",
+        "name": "São Tomé and Príncipe dobra",
+        "symbol": "Db"
+      }
+    ],
+    "callingCode": "+239",
+    "tld": [
+      ".st"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "SA",
+    "cca3": "SAU",
+    "ccn3": "682",
+    "nameEn": "Saudi Arabia",
+    "officialNameEn": "Kingdom of Saudi Arabia",
+    "nameBn": "সৌদি আরব",
+    "flag": "🇸🇦",
+    "capitalEn": "Riyadh",
+    "capitalBn": "রিয়াদ",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "areaKm2": 2149690,
+    "latlng": [
+      25,
+      45
+    ],
+    "borders": [
+      "IRQ",
+      "JOR",
+      "KWT",
+      "OMN",
+      "QAT",
+      "ARE",
+      "YEM"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "SAR",
+        "name": "Saudi riyal",
+        "symbol": "ر.س"
+      }
+    ],
+    "callingCode": "+966",
+    "tld": [
+      ".sa",
+      ".السعودية"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "SN",
+    "cca3": "SEN",
+    "ccn3": "686",
+    "nameEn": "Senegal",
+    "officialNameEn": "Republic of Senegal",
+    "nameBn": "সেনেগাল",
+    "flag": "🇸🇳",
+    "capitalEn": "Dakar",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "areaKm2": 196722,
+    "latlng": [
+      14,
+      -14
+    ],
+    "borders": [
+      "GMB",
+      "GIN",
+      "GNB",
+      "MLI",
+      "MRT"
+    ],
+    "landlocked": false,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "callingCode": "+221",
+    "tld": [
+      ".sn"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "RS",
+    "cca3": "SRB",
+    "ccn3": "688",
+    "nameEn": "Serbia",
+    "officialNameEn": "Republic of Serbia",
+    "nameBn": "সার্বিয়া",
+    "flag": "🇷🇸",
+    "capitalEn": "Belgrade",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "areaKm2": 88361,
+    "latlng": [
+      44,
+      21
+    ],
+    "borders": [
+      "BIH",
+      "BGR",
+      "HRV",
+      "HUN",
+      "UNK",
+      "MKD",
+      "MNE",
+      "ROU"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Serbian"
+    ],
+    "currencies": [
+      {
+        "code": "RSD",
+        "name": "Serbian dinar",
+        "symbol": "дин."
+      }
+    ],
+    "callingCode": "+381",
+    "tld": [
+      ".rs",
+      ".срб"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "SC",
+    "cca3": "SYC",
+    "ccn3": "690",
+    "nameEn": "Seychelles",
+    "officialNameEn": "Republic of Seychelles",
+    "nameBn": null,
+    "flag": "🇸🇨",
+    "capitalEn": "Victoria",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "areaKm2": 452,
+    "latlng": [
+      -4.58333333,
+      55.66666666
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "Seychellois Creole",
+      "English",
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "SCR",
+        "name": "Seychellois rupee",
+        "symbol": "₨"
+      }
+    ],
+    "callingCode": "+248",
+    "tld": [
+      ".sc"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "SL",
+    "cca3": "SLE",
+    "ccn3": "694",
+    "nameEn": "Sierra Leone",
+    "officialNameEn": "Republic of Sierra Leone",
+    "nameBn": "সিয়েরা লিওন",
+    "flag": "🇸🇱",
+    "capitalEn": "Freetown",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "areaKm2": 71740,
+    "latlng": [
+      8.5,
+      -11.5
+    ],
+    "borders": [
+      "GIN",
+      "LBR"
+    ],
+    "landlocked": false,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "SLL",
+        "name": "Sierra Leonean leone",
+        "symbol": "Le"
+      }
+    ],
+    "callingCode": "+232",
+    "tld": [
+      ".sl"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "SG",
+    "cca3": "SGP",
+    "ccn3": "702",
+    "nameEn": "Singapore",
+    "officialNameEn": "Republic of Singapore",
+    "nameBn": "সিঙ্গাপুর",
+    "flag": "🇸🇬",
+    "capitalEn": "Singapore",
+    "capitalBn": "সিঙ্গাপুর",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "areaKm2": 710,
+    "latlng": [
+      1.36666666,
+      103.8
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "Malay",
+      "Tamil",
+      "Chinese"
+    ],
+    "currencies": [
+      {
+        "code": "SGD",
+        "name": "Singapore dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+65",
+    "tld": [
+      ".sg",
+      ".新加坡",
+      ".சிங்கப்பூர்"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "SK",
+    "cca3": "SVK",
+    "ccn3": "703",
+    "nameEn": "Slovakia",
+    "officialNameEn": "Slovak Republic",
+    "nameBn": "স্লোভাকিয়া",
+    "flag": "🇸🇰",
+    "capitalEn": "Bratislava",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "areaKm2": 49037,
+    "latlng": [
+      48.66666666,
+      19.5
+    ],
+    "borders": [
+      "AUT",
+      "CZE",
+      "HUN",
+      "POL",
+      "UKR"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Slovak"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+421",
+    "tld": [
+      ".sk"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "SI",
+    "cca3": "SVN",
+    "ccn3": "705",
+    "nameEn": "Slovenia",
+    "officialNameEn": "Republic of Slovenia",
+    "nameBn": "স্লোভেনিয়া",
+    "flag": "🇸🇮",
+    "capitalEn": "Ljubljana",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "areaKm2": 20273,
+    "latlng": [
+      46.11666666,
+      14.81666666
+    ],
+    "borders": [
+      "AUT",
+      "HRV",
+      "ITA",
+      "HUN"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Slovene"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+386",
+    "tld": [
+      ".si"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "SB",
+    "cca3": "SLB",
+    "ccn3": "090",
+    "nameEn": "Solomon Islands",
+    "officialNameEn": "Solomon Islands",
+    "nameBn": null,
+    "flag": "🇸🇧",
+    "capitalEn": "Honiara",
+    "capitalBn": null,
+    "continent": "Australia/Oceania",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "areaKm2": 28896,
+    "latlng": [
+      -8,
+      159
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "SBD",
+        "name": "Solomon Islands dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+677",
+    "tld": [
+      ".sb"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "SO",
+    "cca3": "SOM",
+    "ccn3": "706",
+    "nameEn": "Somalia",
+    "officialNameEn": "Federal Republic of Somalia",
+    "nameBn": "সোমালিয়া",
+    "flag": "🇸🇴",
+    "capitalEn": "Mogadishu",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "areaKm2": 637657,
+    "latlng": [
+      10,
+      49
+    ],
+    "borders": [
+      "DJI",
+      "ETH",
+      "KEN"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Arabic",
+      "Somali"
+    ],
+    "currencies": [
+      {
+        "code": "SOS",
+        "name": "Somali shilling",
+        "symbol": "Sh"
+      }
+    ],
+    "callingCode": "+252",
+    "tld": [
+      ".so"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "ZA",
+    "cca3": "ZAF",
+    "ccn3": "710",
+    "nameEn": "South Africa",
+    "officialNameEn": "Republic of South Africa",
+    "nameBn": "দক্ষিণ আফ্রিকা",
+    "flag": "🇿🇦",
+    "capitalEn": "Pretoria",
+    "capitalBn": "প্রিটোরিয়া",
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "areaKm2": 1221037,
+    "latlng": [
+      -29,
+      24
+    ],
+    "borders": [
+      "BWA",
+      "LSO",
+      "MOZ",
+      "NAM",
+      "SWZ",
+      "ZWE"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Afrikaans",
+      "English",
+      "Southern Ndebele",
+      "Northern Sotho",
+      "Southern Sotho",
+      "Swazi",
+      "Tswana",
+      "Tsonga",
+      "Venda",
+      "Xhosa",
+      "Zulu"
+    ],
+    "currencies": [
+      {
+        "code": "ZAR",
+        "name": "South African rand",
+        "symbol": "R"
+      }
+    ],
+    "callingCode": "+27",
+    "tld": [
+      ".za"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "KR",
+    "cca3": "KOR",
+    "ccn3": "410",
+    "nameEn": "South Korea",
+    "officialNameEn": "Republic of Korea",
+    "nameBn": "দক্ষিণ কোরিয়া",
+    "flag": "🇰🇷",
+    "capitalEn": "Seoul",
+    "capitalBn": "সিউল",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "areaKm2": 100210,
+    "latlng": [
+      37,
+      127.5
+    ],
+    "borders": [
+      "PRK"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Korean"
+    ],
+    "currencies": [
+      {
+        "code": "KRW",
+        "name": "South Korean won",
+        "symbol": "₩"
+      }
+    ],
+    "callingCode": "+82",
+    "tld": [
+      ".kr",
+      ".한국"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "SS",
+    "cca3": "SSD",
+    "ccn3": "728",
+    "nameEn": "South Sudan",
+    "officialNameEn": "Republic of South Sudan",
+    "nameBn": "দক্ষিণ সুদান",
+    "flag": "🇸🇸",
+    "capitalEn": "Juba",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "areaKm2": 619745,
+    "latlng": [
+      7,
+      30
+    ],
+    "borders": [
+      "CAF",
+      "COD",
+      "ETH",
+      "KEN",
+      "SDN",
+      "UGA"
+    ],
+    "landlocked": true,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "SSP",
+        "name": "South Sudanese pound",
+        "symbol": "£"
+      }
+    ],
+    "callingCode": "+211",
+    "tld": [
+      ".ss"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "ES",
+    "cca3": "ESP",
+    "ccn3": "724",
+    "nameEn": "Spain",
+    "officialNameEn": "Kingdom of Spain",
+    "nameBn": "স্পেন",
+    "flag": "🇪🇸",
+    "capitalEn": "Madrid",
+    "capitalBn": "মাদ্রিদ",
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "areaKm2": 505992,
+    "latlng": [
+      40,
+      -4
+    ],
+    "borders": [
+      "AND",
+      "FRA",
+      "GIB",
+      "PRT",
+      "MAR"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+34",
+    "tld": [
+      ".es"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "LK",
+    "cca3": "LKA",
+    "ccn3": "144",
+    "nameEn": "Sri Lanka",
+    "officialNameEn": "Democratic Socialist Republic of Sri Lanka",
+    "nameBn": "শ্রীলঙ্কা",
+    "flag": "🇱🇰",
+    "capitalEn": "Colombo",
+    "capitalBn": "কলম্বো",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "areaKm2": 65610,
+    "latlng": [
+      7,
+      81
+    ],
+    "borders": [
+      "IND"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Sinhala",
+      "Tamil"
+    ],
+    "currencies": [
+      {
+        "code": "LKR",
+        "name": "Sri Lankan rupee",
+        "symbol": "Rs  රු"
+      }
+    ],
+    "callingCode": "+94",
+    "tld": [
+      ".lk",
+      ".இலங்கை",
+      ".ලංකා"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "SD",
+    "cca3": "SDN",
+    "ccn3": "729",
+    "nameEn": "Sudan",
+    "officialNameEn": "Republic of the Sudan",
+    "nameBn": "সুদান",
+    "flag": "🇸🇩",
+    "capitalEn": "Khartoum",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "areaKm2": 1886068,
+    "latlng": [
+      15,
+      30
+    ],
+    "borders": [
+      "CAF",
+      "TCD",
+      "EGY",
+      "ERI",
+      "ETH",
+      "LBY",
+      "SSD"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "SDG",
+        "name": "Sudanese pound",
+        "symbol": "PT"
+      }
+    ],
+    "callingCode": "+249",
+    "tld": [
+      ".sd"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "SR",
+    "cca3": "SUR",
+    "ccn3": "740",
+    "nameEn": "Suriname",
+    "officialNameEn": "Republic of Suriname",
+    "nameBn": "সুরিনাম",
+    "flag": "🇸🇷",
+    "capitalEn": "Paramaribo",
+    "capitalBn": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America",
+    "areaKm2": 163820,
+    "latlng": [
+      4,
+      -56
+    ],
+    "borders": [
+      "BRA",
+      "GUF",
+      "GUY"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Dutch"
+    ],
+    "currencies": [
+      {
+        "code": "SRD",
+        "name": "Surinamese dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+597",
+    "tld": [
+      ".sr"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "SE",
+    "cca3": "SWE",
+    "ccn3": "752",
+    "nameEn": "Sweden",
+    "officialNameEn": "Kingdom of Sweden",
+    "nameBn": "সুইডেন",
+    "flag": "🇸🇪",
+    "capitalEn": "Stockholm",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "areaKm2": 450295,
+    "latlng": [
+      62,
+      15
+    ],
+    "borders": [
+      "FIN",
+      "NOR"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Swedish"
+    ],
+    "currencies": [
+      {
+        "code": "SEK",
+        "name": "Swedish krona",
+        "symbol": "kr"
+      }
+    ],
+    "callingCode": "+46",
+    "tld": [
+      ".se"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "CH",
+    "cca3": "CHE",
+    "ccn3": "756",
+    "nameEn": "Switzerland",
+    "officialNameEn": "Swiss Confederation",
+    "nameBn": "সুইজারল্যান্ড",
+    "flag": "🇨🇭",
+    "capitalEn": "Bern",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "areaKm2": 41284,
+    "latlng": [
+      47,
+      8
+    ],
+    "borders": [
+      "AUT",
+      "FRA",
+      "ITA",
+      "LIE",
+      "DEU"
+    ],
+    "landlocked": true,
+    "languages": [
+      "French",
+      "Swiss German",
+      "Italian",
+      "Romansh"
+    ],
+    "currencies": [
+      {
+        "code": "CHF",
+        "name": "Swiss franc",
+        "symbol": "Fr."
+      }
+    ],
+    "callingCode": "+41",
+    "tld": [
+      ".ch"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "SY",
+    "cca3": "SYR",
+    "ccn3": "760",
+    "nameEn": "Syria",
+    "officialNameEn": "Syrian Arab Republic",
+    "nameBn": "সিরিয়া",
+    "flag": "🇸🇾",
+    "capitalEn": "Damascus",
+    "capitalBn": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "areaKm2": 185180,
+    "latlng": [
+      35,
+      38
+    ],
+    "borders": [
+      "IRQ",
+      "ISR",
+      "JOR",
+      "LBN",
+      "TUR"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "SYP",
+        "name": "Syrian pound",
+        "symbol": "£"
+      }
+    ],
+    "callingCode": "+963",
+    "tld": [
+      ".sy",
+      "سوريا."
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "TW",
+    "cca3": "TWN",
+    "ccn3": "158",
+    "nameEn": "Taiwan",
+    "officialNameEn": "Republic of China (Taiwan)",
+    "nameBn": "তাইওয়ান",
+    "flag": "🇹🇼",
+    "capitalEn": "Taipei",
+    "capitalBn": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "areaKm2": 36193,
+    "latlng": [
+      23.5,
+      121
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "Chinese"
+    ],
+    "currencies": [
+      {
+        "code": "TWD",
+        "name": "New Taiwan dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+886",
+    "tld": [
+      ".tw",
+      ".台灣",
+      ".台湾"
+    ],
+    "unMember": false,
+    "recognitionStatus": "disputed",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "TJ",
+    "cca3": "TJK",
+    "ccn3": "762",
+    "nameEn": "Tajikistan",
+    "officialNameEn": "Republic of Tajikistan",
+    "nameBn": "তাজিকিস্তান",
+    "flag": "🇹🇯",
+    "capitalEn": "Dushanbe",
+    "capitalBn": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "areaKm2": 143100,
+    "latlng": [
+      39,
+      71
+    ],
+    "borders": [
+      "AFG",
+      "CHN",
+      "KGZ",
+      "UZB"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Russian",
+      "Tajik"
+    ],
+    "currencies": [
+      {
+        "code": "TJS",
+        "name": "Tajikistani somoni",
+        "symbol": "ЅМ"
+      }
+    ],
+    "callingCode": "+992",
+    "tld": [
+      ".tj"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "TZ",
+    "cca3": "TZA",
+    "ccn3": "834",
+    "nameEn": "Tanzania",
+    "officialNameEn": "United Republic of Tanzania",
+    "nameBn": "তানজানিয়া",
+    "flag": "🇹🇿",
+    "capitalEn": "Dodoma",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "areaKm2": 945087,
+    "latlng": [
+      -6,
+      35
+    ],
+    "borders": [
+      "BDI",
+      "COD",
+      "KEN",
+      "MWI",
+      "MOZ",
+      "RWA",
+      "UGA",
+      "ZMB"
+    ],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "currencies": [
+      {
+        "code": "TZS",
+        "name": "Tanzanian shilling",
+        "symbol": "Sh"
+      }
+    ],
+    "callingCode": "+255",
+    "tld": [
+      ".tz"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "TH",
+    "cca3": "THA",
+    "ccn3": "764",
+    "nameEn": "Thailand",
+    "officialNameEn": "Kingdom of Thailand",
+    "nameBn": "থাইল্যান্ড",
+    "flag": "🇹🇭",
+    "capitalEn": "Bangkok",
+    "capitalBn": "ব্যাংকক",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "areaKm2": 513120,
+    "latlng": [
+      15,
+      100
+    ],
+    "borders": [
+      "MMR",
+      "KHM",
+      "LAO",
+      "MYS"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Thai"
+    ],
+    "currencies": [
+      {
+        "code": "THB",
+        "name": "Thai baht",
+        "symbol": "฿"
+      }
+    ],
+    "callingCode": "+66",
+    "tld": [
+      ".th",
+      ".ไทย"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "TL",
+    "cca3": "TLS",
+    "ccn3": "626",
+    "nameEn": "Timor-Leste",
+    "officialNameEn": "Democratic Republic of Timor-Leste",
+    "nameBn": "পূর্ব তিমুর",
+    "flag": "🇹🇱",
+    "capitalEn": "Dili",
+    "capitalBn": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "areaKm2": 14874,
+    "latlng": [
+      -8.83333333,
+      125.91666666
+    ],
+    "borders": [
+      "IDN"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Portuguese",
+      "Tetum"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+670",
+    "tld": [
+      ".tl"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "TG",
+    "cca3": "TGO",
+    "ccn3": "768",
+    "nameEn": "Togo",
+    "officialNameEn": "Togolese Republic",
+    "nameBn": "টোগো",
+    "flag": "🇹🇬",
+    "capitalEn": "Lomé",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "areaKm2": 56785,
+    "latlng": [
+      8,
+      1.16666666
+    ],
+    "borders": [
+      "BEN",
+      "BFA",
+      "GHA"
+    ],
+    "landlocked": false,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "callingCode": "+228",
+    "tld": [
+      ".tg"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "TO",
+    "cca3": "TON",
+    "ccn3": "776",
+    "nameEn": "Tonga",
+    "officialNameEn": "Kingdom of Tonga",
+    "nameBn": null,
+    "flag": "🇹🇴",
+    "capitalEn": "Nuku'alofa",
+    "capitalBn": null,
+    "continent": "Australia/Oceania",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "areaKm2": 747,
+    "latlng": [
+      -20,
+      -175
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "Tongan"
+    ],
+    "currencies": [
+      {
+        "code": "TOP",
+        "name": "Tongan paʻanga",
+        "symbol": "T$"
+      }
+    ],
+    "callingCode": "+676",
+    "tld": [
+      ".to"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "TT",
+    "cca3": "TTO",
+    "ccn3": "780",
+    "nameEn": "Trinidad and Tobago",
+    "officialNameEn": "Republic of Trinidad and Tobago",
+    "nameBn": "ত্রিনিদাদ ও টোবাগো",
+    "flag": "🇹🇹",
+    "capitalEn": "Port of Spain",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "areaKm2": 5130,
+    "latlng": [
+      11,
+      -61
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "TTD",
+        "name": "Trinidad and Tobago dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+1868",
+    "tld": [
+      ".tt"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "TN",
+    "cca3": "TUN",
+    "ccn3": "788",
+    "nameEn": "Tunisia",
+    "officialNameEn": "Tunisian Republic",
+    "nameBn": "তিউনিসিয়া",
+    "flag": "🇹🇳",
+    "capitalEn": "Tunis",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "areaKm2": 163610,
+    "latlng": [
+      34,
+      9
+    ],
+    "borders": [
+      "DZA",
+      "LBY"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "TND",
+        "name": "Tunisian dinar",
+        "symbol": "د.ت"
+      }
+    ],
+    "callingCode": "+216",
+    "tld": [
+      ".tn"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "TR",
+    "cca3": "TUR",
+    "ccn3": "792",
+    "nameEn": "Türkiye",
+    "officialNameEn": "Republic of Türkiye",
+    "nameBn": "তুরস্ক",
+    "flag": "🇹🇷",
+    "capitalEn": "Ankara",
+    "capitalBn": "আঙ্কারা",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "areaKm2": 783562,
+    "latlng": [
+      39,
+      35
+    ],
+    "borders": [
+      "ARM",
+      "AZE",
+      "BGR",
+      "GEO",
+      "GRC",
+      "IRN",
+      "IRQ",
+      "SYR"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Turkish"
+    ],
+    "currencies": [
+      {
+        "code": "TRY",
+        "name": "Turkish lira",
+        "symbol": "₺"
+      }
+    ],
+    "callingCode": "+90",
+    "tld": [
+      ".tr"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "TM",
+    "cca3": "TKM",
+    "ccn3": "795",
+    "nameEn": "Turkmenistan",
+    "officialNameEn": "Turkmenistan",
+    "nameBn": "তুর্কমেনিস্তান",
+    "flag": "🇹🇲",
+    "capitalEn": "Ashgabat",
+    "capitalBn": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "areaKm2": 488100,
+    "latlng": [
+      40,
+      60
+    ],
+    "borders": [
+      "AFG",
+      "IRN",
+      "KAZ",
+      "UZB"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Russian",
+      "Turkmen"
+    ],
+    "currencies": [
+      {
+        "code": "TMT",
+        "name": "Turkmenistan manat",
+        "symbol": "m"
+      }
+    ],
+    "callingCode": "+993",
+    "tld": [
+      ".tm"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "TV",
+    "cca3": "TUV",
+    "ccn3": "798",
+    "nameEn": "Tuvalu",
+    "officialNameEn": "Tuvalu",
+    "nameBn": null,
+    "flag": "🇹🇻",
+    "capitalEn": "Funafuti",
+    "capitalBn": null,
+    "continent": "Australia/Oceania",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "areaKm2": 26,
+    "latlng": [
+      -8,
+      178
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "English",
+      "Tuvaluan"
+    ],
+    "currencies": [
+      {
+        "code": "AUD",
+        "name": "Australian dollar",
+        "symbol": "$"
+      },
+      {
+        "code": "TVD",
+        "name": "Tuvaluan dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+688",
+    "tld": [
+      ".tv"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "UG",
+    "cca3": "UGA",
+    "ccn3": "800",
+    "nameEn": "Uganda",
+    "officialNameEn": "Republic of Uganda",
+    "nameBn": "উগান্ডা",
+    "flag": "🇺🇬",
+    "capitalEn": "Kampala",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "areaKm2": 241550,
+    "latlng": [
+      1,
+      32
+    ],
+    "borders": [
+      "COD",
+      "KEN",
+      "RWA",
+      "SSD",
+      "TZA"
+    ],
+    "landlocked": true,
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "currencies": [
+      {
+        "code": "UGX",
+        "name": "Ugandan shilling",
+        "symbol": "Sh"
+      }
+    ],
+    "callingCode": "+256",
+    "tld": [
+      ".ug"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "UA",
+    "cca3": "UKR",
+    "ccn3": "804",
+    "nameEn": "Ukraine",
+    "officialNameEn": "Ukraine",
+    "nameBn": "ইউক্রেন",
+    "flag": "🇺🇦",
+    "capitalEn": "Kyiv",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "areaKm2": 603500,
+    "latlng": [
+      49,
+      32
+    ],
+    "borders": [
+      "BLR",
+      "HUN",
+      "MDA",
+      "POL",
+      "ROU",
+      "RUS",
+      "SVK"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Ukrainian"
+    ],
+    "currencies": [
+      {
+        "code": "UAH",
+        "name": "Ukrainian hryvnia",
+        "symbol": "₴"
+      }
+    ],
+    "callingCode": "+380",
+    "tld": [
+      ".ua",
+      ".укр"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "AE",
+    "cca3": "ARE",
+    "ccn3": "784",
+    "nameEn": "United Arab Emirates",
+    "officialNameEn": "United Arab Emirates",
+    "nameBn": "সংযুক্ত আরব আমিরাত",
+    "flag": "🇦🇪",
+    "capitalEn": "Abu Dhabi",
+    "capitalBn": "আবুধাবি",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "areaKm2": 83600,
+    "latlng": [
+      24,
+      54
+    ],
+    "borders": [
+      "OMN",
+      "SAU"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "AED",
+        "name": "United Arab Emirates dirham",
+        "symbol": "د.إ"
+      }
+    ],
+    "callingCode": "+971",
+    "tld": [
+      ".ae",
+      "امارات."
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "GB",
+    "cca3": "GBR",
+    "ccn3": "826",
+    "nameEn": "United Kingdom",
+    "officialNameEn": "United Kingdom of Great Britain and Northern Ireland",
+    "nameBn": "যুক্তরাজ্য",
+    "flag": "🇬🇧",
+    "capitalEn": "London",
+    "capitalBn": "লন্ডন",
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "areaKm2": 242900,
+    "latlng": [
+      54,
+      -2
+    ],
+    "borders": [
+      "IRL"
+    ],
+    "landlocked": false,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "GBP",
+        "name": "British pound",
+        "symbol": "£"
+      }
+    ],
+    "callingCode": "+44",
+    "tld": [
+      ".uk"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "US",
+    "cca3": "USA",
+    "ccn3": "840",
+    "nameEn": "United States",
+    "officialNameEn": "United States of America",
+    "nameBn": "যুক্তরাষ্ট্র",
+    "flag": "🇺🇸",
+    "capitalEn": "Washington D.C.",
+    "capitalBn": null,
+    "continent": "North America",
+    "region": "Americas",
+    "subregion": "North America",
+    "areaKm2": 9372610,
+    "latlng": [
+      38,
+      -97
+    ],
+    "borders": [
+      "CAN",
+      "MEX"
+    ],
+    "landlocked": false,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+1",
+    "tld": [
+      ".us"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "UY",
+    "cca3": "URY",
+    "ccn3": "858",
+    "nameEn": "Uruguay",
+    "officialNameEn": "Oriental Republic of Uruguay",
+    "nameBn": "উরুগুয়ে",
+    "flag": "🇺🇾",
+    "capitalEn": "Montevideo",
+    "capitalBn": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America",
+    "areaKm2": 181034,
+    "latlng": [
+      -33,
+      -56
+    ],
+    "borders": [
+      "ARG",
+      "BRA"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "UYU",
+        "name": "Uruguayan peso",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+598",
+    "tld": [
+      ".uy"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "UZ",
+    "cca3": "UZB",
+    "ccn3": "860",
+    "nameEn": "Uzbekistan",
+    "officialNameEn": "Republic of Uzbekistan",
+    "nameBn": "উজবেকিস্তান",
+    "flag": "🇺🇿",
+    "capitalEn": "Tashkent",
+    "capitalBn": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "areaKm2": 447400,
+    "latlng": [
+      41,
+      64
+    ],
+    "borders": [
+      "AFG",
+      "KAZ",
+      "KGZ",
+      "TJK",
+      "TKM"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Russian",
+      "Uzbek"
+    ],
+    "currencies": [
+      {
+        "code": "UZS",
+        "name": "Uzbekistani soʻm",
+        "symbol": "so'm"
+      }
+    ],
+    "callingCode": "+998",
+    "tld": [
+      ".uz"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "VU",
+    "cca3": "VUT",
+    "ccn3": "548",
+    "nameEn": "Vanuatu",
+    "officialNameEn": "Republic of Vanuatu",
+    "nameBn": null,
+    "flag": "🇻🇺",
+    "capitalEn": "Port Vila",
+    "capitalBn": null,
+    "continent": "Australia/Oceania",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "areaKm2": 12189,
+    "latlng": [
+      -16,
+      167
+    ],
+    "borders": [],
+    "landlocked": false,
+    "languages": [
+      "Bislama",
+      "English",
+      "French"
+    ],
+    "currencies": [
+      {
+        "code": "VUV",
+        "name": "Vanuatu vatu",
+        "symbol": "Vt"
+      }
+    ],
+    "callingCode": "+678",
+    "tld": [
+      ".vu"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "VA",
+    "cca3": "VAT",
+    "ccn3": "336",
+    "nameEn": "Vatican City",
+    "officialNameEn": "Vatican City State",
+    "nameBn": "ভ্যাটিকান সিটি",
+    "flag": "🇻🇦",
+    "capitalEn": "Vatican City",
+    "capitalBn": null,
+    "continent": "Europe",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "areaKm2": 0.44,
+    "latlng": [
+      41.9,
+      12.45
+    ],
+    "borders": [
+      "ITA"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Italian",
+      "Latin"
+    ],
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "callingCode": "+3",
+    "tld": [
+      ".va"
+    ],
+    "unMember": true,
+    "recognitionStatus": "observer",
+    "inMapGeometry": false
+  },
+  {
+    "cca2": "VE",
+    "cca3": "VEN",
+    "ccn3": "862",
+    "nameEn": "Venezuela",
+    "officialNameEn": "Bolivarian Republic of Venezuela",
+    "nameBn": "ভেনেজুয়েলা",
+    "flag": "🇻🇪",
+    "capitalEn": "Caracas",
+    "capitalBn": null,
+    "continent": "South America",
+    "region": "Americas",
+    "subregion": "South America",
+    "areaKm2": 916445,
+    "latlng": [
+      8,
+      -66
+    ],
+    "borders": [
+      "BRA",
+      "COL",
+      "GUY"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "VES",
+        "name": "Venezuelan bolívar soberano",
+        "symbol": "Bs.S."
+      }
+    ],
+    "callingCode": "+58",
+    "tld": [
+      ".ve"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "VN",
+    "cca3": "VNM",
+    "ccn3": "704",
+    "nameEn": "Vietnam",
+    "officialNameEn": "Socialist Republic of Vietnam",
+    "nameBn": "ভিয়েতনাম",
+    "flag": "🇻🇳",
+    "capitalEn": "Hanoi",
+    "capitalBn": "হ্যানয়",
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "areaKm2": 331212,
+    "latlng": [
+      16.16666666,
+      107.83333333
+    ],
+    "borders": [
+      "KHM",
+      "CHN",
+      "LAO"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Vietnamese"
+    ],
+    "currencies": [
+      {
+        "code": "VND",
+        "name": "Vietnamese đồng",
+        "symbol": "₫"
+      }
+    ],
+    "callingCode": "+84",
+    "tld": [
+      ".vn"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "EH",
+    "cca3": "ESH",
+    "ccn3": "732",
+    "nameEn": "Western Sahara",
+    "officialNameEn": "Sahrawi Arab Democratic Republic",
+    "nameBn": "পশ্চিম সাহারা",
+    "flag": "🇪🇭",
+    "capitalEn": "El Aaiún",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "areaKm2": 266000,
+    "latlng": [
+      24.5,
+      -13
+    ],
+    "borders": [
+      "DZA",
+      "MRT",
+      "MAR"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Berber",
+      "Hassaniya",
+      "Spanish"
+    ],
+    "currencies": [
+      {
+        "code": "DZD",
+        "name": "Algerian dinar",
+        "symbol": "دج"
+      },
+      {
+        "code": "MAD",
+        "name": "Moroccan dirham",
+        "symbol": "DH"
+      },
+      {
+        "code": "MRU",
+        "name": "Mauritanian ouguiya",
+        "symbol": "UM"
+      }
+    ],
+    "callingCode": "+2",
+    "tld": [
+      ".eh"
+    ],
+    "unMember": false,
+    "recognitionStatus": "disputed",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "YE",
+    "cca3": "YEM",
+    "ccn3": "887",
+    "nameEn": "Yemen",
+    "officialNameEn": "Republic of Yemen",
+    "nameBn": "ইয়েমেন",
+    "flag": "🇾🇪",
+    "capitalEn": "Sana'a",
+    "capitalBn": null,
+    "continent": "Asia",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "areaKm2": 527968,
+    "latlng": [
+      15,
+      48
+    ],
+    "borders": [
+      "OMN",
+      "SAU"
+    ],
+    "landlocked": false,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      {
+        "code": "YER",
+        "name": "Yemeni rial",
+        "symbol": "﷼"
+      }
+    ],
+    "callingCode": "+967",
+    "tld": [
+      ".ye"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "ZM",
+    "cca3": "ZMB",
+    "ccn3": "894",
+    "nameEn": "Zambia",
+    "officialNameEn": "Republic of Zambia",
+    "nameBn": "জাম্বিয়া",
+    "flag": "🇿🇲",
+    "capitalEn": "Lusaka",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "areaKm2": 752612,
+    "latlng": [
+      -15,
+      30
+    ],
+    "borders": [
+      "AGO",
+      "BWA",
+      "COD",
+      "MWI",
+      "MOZ",
+      "NAM",
+      "TZA",
+      "ZWE"
+    ],
+    "landlocked": true,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      {
+        "code": "ZMW",
+        "name": "Zambian kwacha",
+        "symbol": "ZK"
+      }
+    ],
+    "callingCode": "+260",
+    "tld": [
+      ".zm"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  },
+  {
+    "cca2": "ZW",
+    "cca3": "ZWE",
+    "ccn3": "716",
+    "nameEn": "Zimbabwe",
+    "officialNameEn": "Republic of Zimbabwe",
+    "nameBn": "জিম্বাবুয়ে",
+    "flag": "🇿🇼",
+    "capitalEn": "Harare",
+    "capitalBn": null,
+    "continent": "Africa",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "areaKm2": 390757,
+    "latlng": [
+      -20,
+      30
+    ],
+    "borders": [
+      "BWA",
+      "MOZ",
+      "ZAF",
+      "ZMB"
+    ],
+    "landlocked": true,
+    "languages": [
+      "Chibarwe",
+      "English",
+      "Kalanga",
+      "Khoisan",
+      "Ndau",
+      "Northern Ndebele",
+      "Chewa",
+      "Shona",
+      "Sotho",
+      "Tonga",
+      "Tswana",
+      "Tsonga",
+      "Venda",
+      "Xhosa",
+      "Zimbabwean Sign Language"
+    ],
+    "currencies": [
+      {
+        "code": "BWP",
+        "name": "Botswana pula",
+        "symbol": "P"
+      },
+      {
+        "code": "CNY",
+        "name": "Chinese yuan",
+        "symbol": "¥"
+      },
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      },
+      {
+        "code": "GBP",
+        "name": "British pound",
+        "symbol": "£"
+      },
+      {
+        "code": "INR",
+        "name": "Indian rupee",
+        "symbol": "₹"
+      },
+      {
+        "code": "JPY",
+        "name": "Japanese yen",
+        "symbol": "¥"
+      },
+      {
+        "code": "USD",
+        "name": "United States dollar",
+        "symbol": "$"
+      },
+      {
+        "code": "ZAR",
+        "name": "South African rand",
+        "symbol": "Rs"
+      },
+      {
+        "code": "ZWB",
+        "name": "Zimbabwean bonds",
+        "symbol": "$"
+      }
+    ],
+    "callingCode": "+263",
+    "tld": [
+      ".zw"
+    ],
+    "unMember": true,
+    "recognitionStatus": "un_member",
+    "inMapGeometry": true
+  }
+]

@@ -1,0 +1,169 @@
+[
+  {
+    "id": "topic-equator",
+    "group": "coordinates",
+    "titleEn": "Equator",
+    "titleBn": "বিষুবরেখা",
+    "summaryEn": "The 0° circle of latitude midway between the North and South Poles (~40,075 km circumference), dividing Earth into Northern and Southern Hemispheres.",
+    "summaryBn": "উত্তর ও দক্ষিণ মেরুর ঠিক মাঝখানের ০° অক্ষরেখা (পরিধি ~৪০,০৭৫ কিমি), যা পৃথিবীকে উত্তর ও দক্ষিণ গোলার্ধে ভাগ করে।",
+    "mapOverlay": "equator"
+  },
+  {
+    "id": "topic-prime-meridian",
+    "group": "coordinates",
+    "titleEn": "Prime Meridian",
+    "titleBn": "মূল মধ্যরেখা",
+    "summaryEn": "The 0° line of longitude passing near Greenwich, London (IERS Reference Meridian), serving as the baseline for longitude and UTC time.",
+    "summaryBn": "লন্ডনের গ্রিনিচের নিকট দিয়ে যাওয়া ০° দ্রাঘিমারেখা, যা দ্রাঘিমাংশ ও UTC সময় গণনার ভিত্তি।",
+    "mapOverlay": "prime-meridian"
+  },
+  {
+    "id": "topic-tropic-cancer",
+    "group": "coordinates",
+    "titleEn": "Tropic of Cancer",
+    "titleBn": "কর্কটক্রান্তি রেখা",
+    "summaryEn": "Located at ~23.436° N, where the Sun reaches directly overhead at the June solstice. Passes directly through central Bangladesh.",
+    "summaryBn": "প্রায় ২৩.৪৩৬° উত্তর অক্ষাংশে অবস্থিত; জুন মাসে সূর্য এখানে লম্বভাবে কিরণ দেয়। এটি বাংলাদেশের মধ্য দিয়েও গেছে।",
+    "mapOverlay": "tropic-of-cancer"
+  },
+  {
+    "id": "topic-tropic-capricorn",
+    "group": "coordinates",
+    "titleEn": "Tropic of Capricorn",
+    "titleBn": "মকরক্রান্তি রেখা",
+    "summaryEn": "Located at ~23.436° S, marking the southernmost latitude of the overhead Sun during the December solstice.",
+    "summaryBn": "প্রায় ২৩.৪৩৬° দক্ষিণ অক্ষাংশে অবস্থিত; ডিসেম্বর মাসে সূর্য এখানে লম্বভাবে কিরণ দেয়।",
+    "mapOverlay": "tropic-of-capricorn"
+  },
+  {
+    "id": "topic-arctic-circle",
+    "group": "coordinates",
+    "titleEn": "Arctic Circle",
+    "titleBn": "সুমেরুবৃত্ত",
+    "summaryEn": "At ~66.564° N, north of which 24-hour polar day (midnight sun) and polar night occur at the solstices.",
+    "summaryBn": "প্রায় ৬৬.৫৬৪° উত্তর অক্ষাংশ; এর উত্তরে গ্রীষ্মে ২৪ ঘণ্টা দিন ও শীতে ২৪ ঘণ্টা রাত দেখা যায়।",
+    "mapOverlay": "arctic-circle"
+  },
+  {
+    "id": "topic-antarctic-circle",
+    "group": "coordinates",
+    "titleEn": "Antarctic Circle",
+    "titleBn": "কুমেরুবৃত্ত",
+    "summaryEn": "At ~66.564° S, encircling most of Antarctica and marking the northern edge of southern polar day/night.",
+    "summaryBn": "প্রায় ৬৬.৫৬৪° দক্ষিণ অক্ষাংশ; অ্যান্টার্কটিকার অধিকাংশ অঞ্চলকে ঘিরে অবস্থিত।",
+    "mapOverlay": "antarctic-circle"
+  },
+  {
+    "id": "topic-idl",
+    "group": "coordinates",
+    "titleEn": "International Date Line",
+    "titleBn": "আন্তর্জাতিক তারিখ রেখা",
+    "summaryEn": "Nominally follows 180° longitude across the Pacific Ocean, adjusting east/west around nations so islands share one calendar date.",
+    "summaryBn": "প্রশান্ত মহাসাগরের ১৮০° দ্রাঘিমা অনুসরণকারী রেখা, যা দ্বীপরাষ্ট্রগুলোর সুবিধার্থে কিছু স্থানে বাঁকানো।",
+    "mapOverlay": "international-date-line"
+  },
+  {
+    "id": "topic-latitude",
+    "group": "coordinates",
+    "titleEn": "Latitude",
+    "titleBn": "অক্ষাংশ",
+    "summaryEn": "Angular distance north or south of the Equator measured from 0° to 90° N/S. Parallels of latitude never intersect.",
+    "summaryBn": "বিষুবরেখা থেকে উত্তরে বা দক্ষিণে ০° থেকে ৯০° পর্যন্ত কৌণিক দূরত্ব। অক্ষরেখাগুলো পরস্পরের সমান্তরাল।"
+  },
+  {
+    "id": "topic-longitude",
+    "group": "coordinates",
+    "titleEn": "Longitude",
+    "titleBn": "দ্রাঘিমাংশ",
+    "summaryEn": "Angular distance east or west of the Prime Meridian measured from 0° to 180° E/W. All meridians converge at the North and South Poles.",
+    "summaryBn": "মূল মধ্যরেখা থেকে পূর্বে বা পশ্চিমে ০° থেকে ১৮০° পর্যন্ত কৌণিক দূরত্ব। সব দ্রাঘিমারেখা মেরুতে মিলিত হয়।"
+  },
+  {
+    "id": "topic-hemispheres",
+    "group": "coordinates",
+    "titleEn": "Hemispheres",
+    "titleBn": "গোলার্ধসমূহ",
+    "summaryEn": "Earth is divided into Northern/Southern Hemispheres by the Equator and Eastern/Western Hemispheres by the Prime Meridian and 180° meridian.",
+    "summaryBn": "বিষুবরেখা পৃথিবীকে উত্তর-দক্ষিণ গোলার্ধে এবং মূল মধ্যরেখা ও ১৮০° রেখা পূর্ব-পশ্চিম গোলার্ধে ভাগ করে।"
+  },
+  {
+    "id": "topic-time-zones",
+    "group": "earth",
+    "titleEn": "Time Zones",
+    "titleBn": "সময় অঞ্চল",
+    "summaryEn": "Because Earth rotates 360° in 24 hours, every 15° of longitude corresponds to 1 hour of solar time. Official zones adjust to political borders (Bangladesh is UTC+6).",
+    "summaryBn": "পৃথিবী ২৪ ঘণ্টায় ৩৬০° ঘোরে, তাই প্রতি ১৫° দ্রাঘিমায় ১ ঘণ্টা সময়ের পার্থক্য হয়। বাংলাদেশের প্রমাণ সময় UTC+৬।"
+  },
+  {
+    "id": "topic-rotation",
+    "group": "earth",
+    "titleEn": "Earth’s Rotation",
+    "titleBn": "পৃথিবীর আহ্নিক গতি (ঘূর্ণন)",
+    "summaryEn": "Earth spins west-to-east on its tilted axis (~23.436°) roughly every 24 hours (solar day), causing day and night and the Coriolis deflection.",
+    "summaryBn": "পৃথিবী নিজ অক্ষের ওপর পশ্চিম থেকে পূর্বে প্রায় ২৪ ঘণ্টায় একবার ঘোরে; এর ফলে দিন-রাত্রি হয়।"
+  },
+  {
+    "id": "topic-revolution",
+    "group": "earth",
+    "titleEn": "Earth’s Revolution",
+    "titleBn": "পৃথিবীর বার্ষিক গতি (পরিক্রমণ)",
+    "summaryEn": "Earth orbits the Sun every 365.2422 days. Combined with axial tilt, this orbit drives the annual cycle of seasons, solstices, and equinoxes.",
+    "summaryBn": "পৃথিবী প্রায় ৩৬৫.২৫ দিনে সূর্যকে একবার প্রদক্ষিণ করে; অক্ষীয় নতির সাথে মিলে এর ফলে ঋতু পরিবর্তন ঘটে।"
+  },
+  {
+    "id": "topic-climate-zones",
+    "group": "climate",
+    "titleEn": "Climate Zones",
+    "titleBn": "জলবায়ু অঞ্চল",
+    "summaryEn": "Latitude and solar angle create broad tropical, subtropical/temperate, and polar zones, refined locally by oceans, altitude, and monsoons (Köppen system).",
+    "summaryBn": "অক্ষাংশ ও সূর্যের তির্যকতার ফলে ক্রান্তীয়, নাতিশীতোষ্ণ ও মেরু জলবায়ু অঞ্চল গঠিত হয়।"
+  },
+  {
+    "id": "topic-tectonic-plates",
+    "group": "geology",
+    "titleEn": "Tectonic Plates",
+    "titleBn": "টেকটোনিক প্লেট",
+    "summaryEn": "Earth’s rigid lithosphere is broken into major plates (such as Pacific, Eurasian, Indian, African, North/South American, Antarctic) moving a few centimeters yearly.",
+    "summaryBn": "পৃথিবীর কঠিন ভূত্বক কয়েকটি বৃহৎ প্লেটে বিভক্ত, যা বছরে কয়েক সেন্টিমিটার করে ধীরে সরে যায়।"
+  },
+  {
+    "id": "topic-plate-boundaries",
+    "group": "geology",
+    "titleEn": "Plate Boundaries",
+    "titleBn": "প্লেট সীমানা",
+    "summaryEn": "Three main types: divergent (pulling apart, e.g., Mid-Atlantic Ridge), convergent (colliding/subducting, e.g., Himalayas & Andes), and transform (sliding past, e.g., San Andreas).",
+    "summaryBn": "প্রধানত তিন প্রকার: অপসারী (আলাদা হওয়া), অভিসারী (সংঘর্ষ, যেমন হিমালয়) এবং ট্রান্সফর্ম (পাশাপাশি ঘর্ষণ) সীমানা।"
+  },
+  {
+    "id": "topic-earthquakes",
+    "group": "geology",
+    "titleEn": "Earthquakes",
+    "titleBn": "ভূমিকম্প",
+    "summaryEn": "Sudden release of accumulated seismic strain along faults and plate boundaries generates seismic waves measured using moment magnitude (Mw).",
+    "summaryBn": "ভূত্বকের চ্যুতি বা প্লেট সীমানায় জমে থাকা শক্তি হঠাৎ মুক্ত হলে ভূমিকম্প হয়; এটি মোমেন্ট ম্যাগনিচিউড স্কেলে মাপা হয়।"
+  },
+  {
+    "id": "topic-volcanoes",
+    "group": "geology",
+    "titleEn": "Volcanoes",
+    "titleBn": "আগ্নেয়গিরি",
+    "summaryEn": "Vents where magma, ash, and gases erupt from beneath Earth’s crust—common at subduction zones, mid-ocean ridges, and mantle hotspots (such as Hawaii).",
+    "summaryBn": "যে ফাটল বা মুখ দিয়ে ভূগর্ভের গলিত ম্যাগমা, ছাই ও গ্যাস বেরিয়ে আসে তাকে আগ্নেয়গিরি বলে।"
+  },
+  {
+    "id": "topic-ring-of-fire",
+    "group": "geology",
+    "titleEn": "Pacific Ring of Fire",
+    "titleBn": "প্রশান্ত মহাসাগরীয় আগ্নেয় মেখলা (রিং অব ফায়ার)",
+    "summaryEn": "A horseshoe-shaped ~40,000 km tectonic belt encircling the Pacific Ocean containing roughly 75% of the world’s active volcanoes and ~90% of earthquakes.",
+    "summaryBn": "প্রশান্ত মহাসাগরকে ঘিরে থাকা ~৪০,০০০ কিমি দীর্ঘ টেকটোনিক বলয়, যেখানে বিশ্বের প্রায় ৭৫% সক্রিয় আগ্নেয়গিরি ও ৯০% ভূমিকম্প ঘটে।"
+  },
+  {
+    "id": "topic-ocean-currents",
+    "group": "climate",
+    "titleEn": "Ocean Currents",
+    "titleBn": "সমুদ্রস্রোত",
+    "summaryEn": "Continuous directed movements of seawater driven by wind, Earth’s rotation (Coriolis effect), salinity, and temperature—examples include the Gulf Stream and Humboldt Current.",
+    "summaryBn": "বায়ুপ্রবাহ, পৃথিবীর ঘূর্ণন, লবণাক্ততা ও তাপমাত্রার পার্থক্যে সৃষ্ট সমুদ্রজলের প্রবাহ (যেমন গালফ স্ট্রিম ও হামবোল্ট স্রোত)।"
+  }
+]
